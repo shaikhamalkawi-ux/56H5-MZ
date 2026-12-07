@@ -1,0 +1,53 @@
+{
+  "scope": "Compact published-derived-feature reconstruction; raw signal files and calibration documents are not included.",
+  "inputs": [
+    {
+      "file": "inputs/saarland_features.csv",
+      "source_dataset_doi": "10.5281/zenodo.15376390",
+      "source_version": "v1, CSV/Python",
+      "source_license": "CC BY 4.0",
+      "upstream_archive": "H5_Saarland_Signal_Separation_R3_Audit.zip",
+      "upstream_archive_sha256": "96813cb36ad5e6efac91c9b72b01a674ad37da4643f21354ef8566454b03cba6",
+      "upstream_member": "inputs/FEATURES.csv",
+      "upstream_member_sha256": "354861819dae50aa5cce535b14f97d897c617426667a2be4662d58b5c0f2bfa8",
+      "transform": "Column selection only; retained decimal feature strings are unchanged. Row count 72 = 24 records x 3 axes. Export contains no source worker, contact, or storage identifiers.",
+      "retained_columns": [
+        "bearing",
+        "target_rpm",
+        "recorded_rpm",
+        "role",
+        "axis",
+        "rms_numeric_units",
+        "pearson_kurtosis",
+        "energy_fraction_0_3000hz",
+        "centroid_0_3000hz"
+      ],
+      "public_input_sha256": "a417e62a91625d7e3efe5603cc0bddf845306ed57012df9c7fa08dc0bade9ab5",
+      "public_input_bytes": 7358
+    },
+    {
+      "file": "inputs/ottawa_features.csv",
+      "source_dataset_doi": "10.17632/y2px5tg92h.5",
+      "source_version": "5",
+      "source_license": "CC BY 4.0",
+      "upstream_archive": "H5_Ottawa_V5_NominalProtocol_ExternalPilot_Audit.zip",
+      "upstream_archive_sha256": "84840656ec8dc1858ac9ce8d0704b41036a2fb92b1653df16adf39f89fc75697",
+      "upstream_member": "results/features.csv",
+      "upstream_member_sha256": "50f9d48ad4d0ad77e5a69880ed597016a97c343b2a7220f295bc6e5ef7e66328",
+      "transform": "Byte-identical copy of 23-row rounded-feature ledger. No raw vibration, audio, temperature or acquisition files included.",
+      "public_input_sha256": "50f9d48ad4d0ad77e5a69880ed597016a97c343b2a7220f295bc6e5ef7e66328",
+      "public_input_bytes": 1645
+    }
+  ],
+  "expected_outputs": "Independently reconstructed from the frozen features; every reported central value compared exactly with the previously archived results.",
+  "reconstruction": "Python standard library; exact integer distances, exact rational ranks; no imported analysis implementation and no numerical optimizer.",
+  "public_source_metadata_checked": "2026-12-07",
+  "not_claimed": [
+    "New physical experiments",
+    "New independently sampled test units",
+    "Raw-signal re-extraction in this compact replay",
+    "Calibrated sensor-uncertainty envelopes",
+    "Field classification accuracy",
+    "Exchangeability or statistical false-alarm control"
+  ]
+}

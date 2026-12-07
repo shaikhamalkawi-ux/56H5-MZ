@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "source_role": "published derived distances; fixed-ledger verification",
+  "assignments": 1600,
+  "all_joint_assignments_blocked": true,
+  "individually_safe_own_wrong_pools": [
+    5,
+    38
+  ],
+  "individually_safe_fixed_union_wrong_pool": [
+    5,
+    0
+  ],
+  "gamma_exact": "118648728968511/119747212457750",
+  "stable_infeasibility_boundary_exact": "1098483489239/238395941426261",
+  "stable_infeasibility_boundary_percent_display": 0.46078112012606365,
+  "shared_positive_channel_scale_checks": 1600,
+  "equality_is_infeasible": true,
+  "physical_calibration": "NOT_ESTABLISHED",
+  "new_measured_experiments": 0
+}

@@ -1,0 +1,67 @@
+{
+  "evidence_status": "CONDITIONAL_ON_SUPPLIED_FEATURE_ERROR_SET",
+  "physical_calibration_performed": false,
+  "mathematical_status": "ROBUST_FEASIBLE",
+  "metrology_readiness": {
+    "status": "HOLD_MISSING_EVIDENCE",
+    "missing_fields": [
+      "measurement_model",
+      "instrument_chain_identity",
+      "calibration_reference",
+      "operating_conditions",
+      "joint_error_set",
+      "preprocessing_quantization"
+    ],
+    "evidence_verified_by_adapter": false
+  },
+  "adverse_endpoint": {
+    "verdict": "FEASIBLE",
+    "radius": [
+      "2909/200"
+    ],
+    "assignments_checked": 1
+  },
+  "favorable_endpoint": {
+    "verdict": "FEASIBLE",
+    "radius": [
+      "2309/200"
+    ],
+    "assignments_checked": 1
+  },
+  "relative_radius": "309/2600",
+  "relative_theorem_admissible": true,
+  "distance_records": [
+    {
+      "target": "constructed_target",
+      "exemplar": "desired",
+      "channel": "c1",
+      "target_role": "represented",
+      "role": "true",
+      "nominal": "13",
+      "lower": "2309/200",
+      "upper": "2909/200",
+      "difference_halfwidth": [
+        "3/20",
+        "3/20"
+      ],
+      "adverse": "2909/200",
+      "favorable": "2309/200"
+    },
+    {
+      "target": "constructed_target",
+      "exemplar": "rival",
+      "channel": "c1",
+      "target_role": "represented",
+      "role": "wrong",
+      "nominal": "52",
+      "lower": "9809/200",
+      "upper": "11009/200",
+      "difference_halfwidth": [
+        "3/20",
+        "3/20"
+      ],
+      "adverse": "9809/200",
+      "favorable": "11009/200"
+    }
+  ]
+}

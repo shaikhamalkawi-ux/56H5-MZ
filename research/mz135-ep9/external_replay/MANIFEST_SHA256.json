@@ -1,0 +1,42 @@
+{
+  "PROVENANCE.json": {
+    "bytes": 2691,
+    "sha256": "e636e0b2106877ebc8d7988165e4c594fda1c88122f70ecc524e55290effff62"
+  },
+  "README.md": {
+    "bytes": 3916,
+    "sha256": "fb1096ae48952bd03553407094f59028973f74f35553fc3f939e4083d268ccec"
+  },
+  "SOURCES_AND_RIGHTS.md": {
+    "bytes": 3692,
+    "sha256": "64b966cda7b8ca2ee19365eebc0ba51ce60d1d150c7fb78f7ca8b2cd6cbdadb6"
+  },
+  "expected/OTTAWA_ALERT_RECONSTRUCTION.csv": {
+    "bytes": 227,
+    "sha256": "7c2cf748a6705838cb9495c5f3a9c2bd9a410d4f5b96aed66d92742fcd98c0b7"
+  },
+  "expected/OTTAWA_RANK_RECONSTRUCTION.csv": {
+    "bytes": 4371,
+    "sha256": "c4154dcbb8b61c23537a09e0a38fdeba92ae41b57430ab9d19dd8b9b3614b044"
+  },
+  "expected/SAARLAND_CENTRAL_RECONSTRUCTION.csv": {
+    "bytes": 1507,
+    "sha256": "00d8aefe055a0715aa62e4a926ebeb82de9376fa3b5870c87495c2e81594a558"
+  },
+  "expected/SAARLAND_RECIPROCAL_RECONSTRUCTION.csv": {
+    "bytes": 8431,
+    "sha256": "576d1a719045bb13d98553643d4e1d12856dae81123849b390a1ec10e9b75391"
+  },
+  "inputs/ottawa_features.csv": {
+    "bytes": 1645,
+    "sha256": "50f9d48ad4d0ad77e5a69880ed597016a97c343b2a7220f295bc6e5ef7e66328"
+  },
+  "inputs/saarland_features.csv": {
+    "bytes": 7358,
+    "sha256": "a417e62a91625d7e3efe5603cc0bddf845306ed57012df9c7fa08dc0bade9ab5"
+  },
+  "replay.py": {
+    "bytes": 12439,
+    "sha256": "7b02a5eaa80bd70916cc5937e61fe23439e0058aec491e554418feb6b3a4df1b"
+  }
+}

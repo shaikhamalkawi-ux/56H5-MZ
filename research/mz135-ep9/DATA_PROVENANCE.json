@@ -1,0 +1,51 @@
+[
+  {
+    "path": "data/published_figure_inputs/applied_replay_ledger.csv",
+    "bytes": 8088,
+    "sha256": "01d815e521695b992e528c11a76c6f6b53522366c6a2ab02b31ba5a6a630f5c4",
+    "source": "MZ135-EP8 figure reproduction inputs; baseline package SHA256 7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+    "role": "Previously reported derived figure data; no raw signals"
+  },
+  {
+    "path": "data/published_figure_inputs/compact_upc_conflict.csv",
+    "bytes": 1154,
+    "sha256": "974d904b695947b994a72cc1e93300ca4c6159b369076d17b99fd0b63c38035a",
+    "source": "MZ135-EP8 figure reproduction inputs; baseline package SHA256 7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+    "role": "Previously reported derived figure data; no raw signals"
+  },
+  {
+    "path": "data/published_figure_inputs/matched_summary.csv",
+    "bytes": 13068,
+    "sha256": "dc750232164a6d6aa2d070dd3fac6f9bfc68e2e98a8b20588626fc8fd0c3e156",
+    "source": "MZ135-EP8 figure reproduction inputs; baseline package SHA256 7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+    "role": "Previously reported derived figure data; no raw signals"
+  },
+  {
+    "path": "data/published_figure_inputs/robustness.csv",
+    "bytes": 20549,
+    "sha256": "7f7f2d2b0f8ec52c96f2bb0fd41085c07818e09e8ee6b3d4ded36c3e1a50a924",
+    "source": "MZ135-EP8 figure reproduction inputs; baseline package SHA256 7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+    "role": "Previously reported derived figure data; no raw signals"
+  },
+  {
+    "path": "data/published_figure_inputs/ross_summary.csv",
+    "bytes": 47381,
+    "sha256": "c7d409a0846c0ecaa89cfdfb215dbdd08dd731ab4216d374330c7318dfa0b2b2",
+    "source": "MZ135-EP8 figure reproduction inputs; baseline package SHA256 7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+    "role": "Previously reported derived figure data; no raw signals"
+  },
+  {
+    "path": "data/published_figure_inputs/saar_summary.csv",
+    "bytes": 115769,
+    "sha256": "aad9d88ea6cb95fd561a39728c4c5cd3d72ffa7b3e403f6028bfb0af213d7fdc",
+    "source": "MZ135-EP8 figure reproduction inputs; baseline package SHA256 7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+    "role": "Previously reported derived figure data; no raw signals"
+  },
+  {
+    "path": "data/published_figure_inputs/upc_two_targets.csv",
+    "bytes": 8049,
+    "sha256": "e67deeb06cd0b6d6a67bea66732a1ab31f0a7f3c125e3398f4bd4b8f308412eb",
+    "source": "MZ135-EP8 figure reproduction inputs; baseline package SHA256 7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+    "role": "Previously reported derived figure data; no raw signals"
+  }
+]

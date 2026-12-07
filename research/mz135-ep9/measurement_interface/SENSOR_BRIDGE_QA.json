@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "seed": 20261207,
+  "purpose": "Adapter verification only; no physical experiment",
+  "checks": {
+    "box_extrema": 250,
+    "shared_mode_containment": 25600,
+    "quantizer_cells": 85,
+    "family_endpoint_containment": 750,
+    "positive_scale_family_invariance": 150,
+    "endpoint_oracle": 300,
+    "edge_checks": 14,
+    "admission_checks": 14
+  },
+  "total_checks": 27163,
+  "all_arithmetic": "Python Fraction; exact rational comparisons",
+  "independent_oracles": "explicit coordinate extrema, shared-mode vertex enumeration, Fraction rounding, complete critical-radius grids"
+}
