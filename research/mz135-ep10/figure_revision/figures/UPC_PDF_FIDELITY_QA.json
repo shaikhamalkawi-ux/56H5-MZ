@@ -1,0 +1,68 @@
+{
+  "baseline_reconstruction_byte_identical": true,
+  "baseline_sha256": "a93054a4cfe7d275a2b348a0773d71d0c3e37220b6b1fe9412117f28a9d96a93",
+  "after_sha256": "cfaea65392db662182fd01689fe88c14f26f9cd228aaddfe83bb366633380825",
+  "canvas_pt": [
+    0.0,
+    0.0,
+    450.0824890136719,
+    297.6888732910156
+  ],
+  "native_vector_path_objects_identical": true,
+  "vector_path_count": 1904,
+  "all_remaining_text_size_origin_bbox_flags_color_identical": true,
+  "remaining_text_span_count": 44,
+  "removed_text_span_count": 2,
+  "pixel_comparison": {
+    "color": {
+      "difference_rectangle_pixels": [
+        31,
+        7,
+        758,
+        71
+      ],
+      "all_pixels_below_difference_identical": true,
+      "image_size": [
+        981,
+        649
+      ]
+    },
+    "gray": {
+      "difference_rectangle_pixels": [
+        31,
+        7,
+        758,
+        71
+      ],
+      "all_pixels_below_difference_identical": true,
+      "image_size": [
+        981,
+        649
+      ]
+    }
+  },
+  "embedded_raster_count": 0,
+  "fonts": [
+    [
+      15,
+      "ttf",
+      "Type0",
+      "EVICAO+DejaVuSans-Bold",
+      "F2",
+      "Identity-H"
+    ],
+    [
+      22,
+      "ttf",
+      "Type0",
+      "BMQQDV+DejaVuSans",
+      "F1",
+      "Identity-H"
+    ]
+  ],
+  "type3_count": 0,
+  "display_width_mm": 166,
+  "display_height_mm": 109.79399148498646,
+  "figure_title_removed_from_output": true,
+  "data_axis_label_min_font_pt": 8.677464660886828
+}

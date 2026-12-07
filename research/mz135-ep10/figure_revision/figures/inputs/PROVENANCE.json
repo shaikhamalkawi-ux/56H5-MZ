@@ -1,0 +1,29 @@
+{
+  "purpose": "Frozen, previously published/archived inputs for an editorial-only UPC figure redraw. No result analysis is rerun.",
+  "ep8_archive_sha256": "7e3a8dfe7f020d7b83af4a6077b2c3281fcda6e0286a372df76d88a4f74d0f2d",
+  "ep9_public_commit": "3e1db2b51b41d5af60c7d0ec084e563906144056",
+  "original_plot_source": "https://github.com/shaikhamalkawi-ux/56H5-MZ/blob/3e1db2b51b41d5af60c7d0ec084e563906144056/research/mz135-ep9/code/build_figures.py",
+  "original_plot_source_sha256": "40978ac1a289319b269e87bd66e3c1b7f02f5f760ecefee2b0b6ebcd066faf9a",
+  "inputs": {
+    "upc_grid_exact.csv": {
+      "bytes": 88409,
+      "sha256": "6983471f842fe45857e2d264f68f27edfd8f3cd53de1b02162da763510ab2b59",
+      "ep8_archive_member": "figure_reproduction/results/upc_grid_exact.csv",
+      "ep8_manifest_identity_verified": true
+    },
+    "compact_upc_conflict.csv": {
+      "bytes": 1154,
+      "sha256": "974d904b695947b994a72cc1e93300ca4c6159b369076d17b99fd0b63c38035a",
+      "ep8_archive_member": "figure_reproduction/inputs/compact_upc_conflict.csv",
+      "ep8_manifest_identity_verified": true,
+      "ep9_public_member": "data/published_figure_inputs/compact_upc_conflict.csv"
+    },
+    "upc_two_targets.csv": {
+      "bytes": 8049,
+      "sha256": "e67deeb06cd0b6d6a67bea66732a1ab31f0a7f3c125e3398f4bd4b8f308412eb",
+      "ep8_archive_member": "figure_reproduction/inputs/upc_two_targets.csv",
+      "ep8_manifest_identity_verified": true,
+      "ep9_public_member": "data/published_figure_inputs/upc_two_targets.csv"
+    }
+  }
+}

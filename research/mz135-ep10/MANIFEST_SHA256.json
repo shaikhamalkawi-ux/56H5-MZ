@@ -1,0 +1,91 @@
+{
+  "purpose": "EP10 editorial addendum and unexecuted validation plan; no new scientific results",
+  "baseline_commit": "3e1db2b51b41d5af60c7d0ec084e563906144056",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3414,
+      "sha256": "6055699f5d20856bbf81a2a6fbb42ad00668d8cc1f62a4e82435d76905e25b39"
+    },
+    {
+      "path": "SCOPE_AND_EVIDENCE.md",
+      "bytes": 6124,
+      "sha256": "0d35a28de62b4c01c1538ab919dfd79f763c2d86d96b69d4f9b41f9f2de2c2b9"
+    },
+    {
+      "path": "figure_revision/figures/README.md",
+      "bytes": 3177,
+      "sha256": "d2b9460f932918fb7432a86ffab8f35f358cb578742f80d1ce593104e5ec7f30"
+    },
+    {
+      "path": "figure_revision/figures/UPC_PDF_FIDELITY_QA.json",
+      "bytes": 1459,
+      "sha256": "feab7df785211ccc859a8e51780fd70530789177e449e24e99197022f10f646b"
+    },
+    {
+      "path": "figure_revision/figures/UPC_REDRAW_QA.json",
+      "bytes": 6361,
+      "sha256": "6b95b58bd5927ed1e7f3f59e7bcb1e10a3befe3ca12e7d78ef52d8ded4c0c69d"
+    },
+    {
+      "path": "figure_revision/figures/UPC_before_after_166mm.pdf",
+      "bytes": 194629,
+      "sha256": "cfe960a00ef52cda225694a1c63fd22825a40484502c282bccb1eb5b0d7dec1c"
+    },
+    {
+      "path": "figure_revision/figures/inputs/PROVENANCE.json",
+      "bytes": 1538,
+      "sha256": "b9e18dc3e67a14d45b517511615ba295228f2ca64b16b6a2ba5f66cfd4ea25d1"
+    },
+    {
+      "path": "figure_revision/figures/inputs/SHA256SUMS",
+      "bytes": 262,
+      "sha256": "069f01a3cd81fe977a158fdc704fd6a0647e1df03376ff005435d0adcb0cd5de"
+    },
+    {
+      "path": "figure_revision/figures/inputs/compact_upc_conflict.csv",
+      "bytes": 1154,
+      "sha256": "974d904b695947b994a72cc1e93300ca4c6159b369076d17b99fd0b63c38035a"
+    },
+    {
+      "path": "figure_revision/figures/inputs/upc_grid_exact.csv",
+      "bytes": 88409,
+      "sha256": "6983471f842fe45857e2d264f68f27edfd8f3cd53de1b02162da763510ab2b59"
+    },
+    {
+      "path": "figure_revision/figures/inputs/upc_two_targets.csv",
+      "bytes": 8049,
+      "sha256": "e67deeb06cd0b6d6a67bea66732a1ab31f0a7f3c125e3398f4bd4b8f308412eb"
+    },
+    {
+      "path": "figure_revision/figures/upc_conflict.pdf",
+      "bytes": 52782,
+      "sha256": "cfaea65392db662182fd01689fe88c14f26f9cd228aaddfe83bb366633380825"
+    },
+    {
+      "path": "figure_revision/figures/upc_conflict_before.pdf",
+      "bytes": 57001,
+      "sha256": "a93054a4cfe7d275a2b348a0773d71d0c3e37220b6b1fe9412117f28a9d96a93"
+    },
+    {
+      "path": "figure_revision/redraw_upc_conflict.py",
+      "bytes": 9819,
+      "sha256": "717fb62f327f1a2ea70e06d715f4a4d35ff5e21df62e7ff415163cddc771cba8"
+    },
+    {
+      "path": "validation/PROSPECTIVE_FREEZE_REGISTER.csv",
+      "bytes": 4571,
+      "sha256": "58bb9dab691fee6ca952bf1e4681be6917a1ad1aedafb7ce414374a799cb7a85"
+    },
+    {
+      "path": "validation/PROSPECTIVE_UNIT_ASSIGNMENT_TEMPLATE.csv",
+      "bytes": 369,
+      "sha256": "7f329d02dbfc5c612a4680f53e097d84b1d2356987d7a1aeb523ab686169905b"
+    },
+    {
+      "path": "validation/PROSPECTIVE_VALIDATION_PROTOCOL.md",
+      "bytes": 20135,
+      "sha256": "b96ca17191ddade4e947fe607565a0309bdac1a92341d70868677cb173b15ab0"
+    }
+  ]
+}

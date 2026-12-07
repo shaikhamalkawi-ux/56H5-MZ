@@ -1,0 +1,299 @@
+{
+  "scope": "Frozen-figure editorial reconstruction, not scientific analysis or new validation",
+  "removed_figure_text": [
+    "1,600 of 1,600 choices blocked; maximum = 0.990827",
+    "Full feasibility requires > 1. Outline marks one maximum."
+  ],
+  "figure_size_inches": [
+    6.75,
+    4.35
+  ],
+  "original_export_box_inches": [
+    0.4856770833333333,
+    0.2075347222222223,
+    6.251145833333332,
+    4.134567708333332
+  ],
+  "axes_data_and_labels_identical_before_after": true,
+  "axes_snapshot": [
+    {
+      "position": [
+        0.17105534937503433,
+        0.30853009656857133,
+        0.3296139377669206,
+        0.5114699034314286
+      ],
+      "xlim": [
+        -0.5,
+        39.5
+      ],
+      "ylim": [
+        39.5,
+        -0.5
+      ],
+      "xticks": [
+        0.0,
+        9.0,
+        19.0,
+        29.0,
+        39.0
+      ],
+      "yticks": [
+        0.0,
+        9.0,
+        19.0,
+        29.0,
+        39.0
+      ],
+      "xticklabels": [
+        "0",
+        "9",
+        "19",
+        "29",
+        "39"
+      ],
+      "yticklabels": [
+        "0",
+        "9",
+        "19",
+        "29",
+        "39"
+      ],
+      "xlabel": "Exemplar for target 28",
+      "ylabel": "Exemplar for target 19",
+      "title_left": "(a) Full assignment grid",
+      "texts": [],
+      "patches": [
+        {
+          "bounds": [
+            -0.5,
+            8.5,
+            1.0,
+            1.0
+          ],
+          "edge": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linewidth": 1.5
+        },
+        {
+          "bounds": [
+            -0.5,
+            8.5,
+            1.0,
+            1.0
+          ],
+          "edge": [
+            0.09019607843137255,
+            0.17647058823529413,
+            0.25882352941176473,
+            1.0
+          ],
+          "linewidth": 0.45
+        }
+      ],
+      "collections": [
+        {
+          "array_sha256": "6e5209bb10134fefe8834cafd034327e10f25d5d7248ea3b22355590dd9b60cb",
+          "coordinates_sha256": "159228066bb784a19004fafdf67e3545bb25bfdc5fadde4fb10a612ea5b0a009",
+          "color_limits": [
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "position": [
+        0.7548147660201543,
+        0.30853009656857133,
+        0.16480696888346025,
+        0.5114699034314286
+      ],
+      "xlim": [
+        -0.5,
+        1.5
+      ],
+      "ylim": [
+        3.5,
+        -0.5
+      ],
+      "xticks": [
+        0.0,
+        1.0
+      ],
+      "yticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "xticklabels": [
+        "0",
+        "31"
+      ],
+      "yticklabels": [
+        "9",
+        "10",
+        "30",
+        "33"
+      ],
+      "xlabel": "Target 28 exemplar",
+      "ylabel": "Target 19 exemplar",
+      "title_left": "(b) Minimal joins",
+      "texts": [
+        {
+          "text": "S1:3\n0.991",
+          "position": [
+            0,
+            0
+          ],
+          "size": 8.3
+        },
+        {
+          "text": "S1:7\n0.930",
+          "position": [
+            1,
+            0
+          ],
+          "size": 8.3
+        },
+        {
+          "text": "S1:3\n0.991",
+          "position": [
+            0,
+            1
+          ],
+          "size": 8.3
+        },
+        {
+          "text": "S1:7\n0.930",
+          "position": [
+            1,
+            1
+          ],
+          "size": 8.3
+        },
+        {
+          "text": "S1:3\n0.991",
+          "position": [
+            0,
+            2
+          ],
+          "size": 8.3
+        },
+        {
+          "text": "S1:7\n0.930",
+          "position": [
+            1,
+            2
+          ],
+          "size": 8.3
+        },
+        {
+          "text": "S1:3\n0.991",
+          "position": [
+            0,
+            3
+          ],
+          "size": 8.3
+        },
+        {
+          "text": "S1:7\n0.861",
+          "position": [
+            1,
+            3
+          ],
+          "size": 8.3
+        }
+      ],
+      "patches": [],
+      "collections": [
+        {
+          "array_sha256": "f85345b0c8268cd761b919c59038a78471b55e8c12bb52e2c38c3c3ca11dcc11",
+          "coordinates_sha256": "4745f8fe9ff8c7c6ee04951d7c00028a8d8e70021dba7e593b4586fb8a69a149",
+          "color_limits": [
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "position": [
+        0.1,
+        0.15000000000000002,
+        0.8699999999999999,
+        0.03324554372304289
+      ],
+      "xlim": [
+        0.0,
+        1.0
+      ],
+      "ylim": [
+        0.0,
+        1.0
+      ],
+      "xticks": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "yticks": [],
+      "xticklabels": [
+        "0.00",
+        "0.25",
+        "0.50",
+        "0.75",
+        "1.00"
+      ],
+      "yticklabels": [],
+      "xlabel": "Bottleneck (a) / named-blocker ratio (b)",
+      "ylabel": "",
+      "title_left": "",
+      "texts": [],
+      "patches": [],
+      "collections": [
+        {
+          "array_sha256": null,
+          "coordinates_sha256": null,
+          "color_limits": [
+            null,
+            null
+          ]
+        },
+        {
+          "array_sha256": "83b04026c0327e44d7c289bd69f937182745cbcd2d465e8cbc7d5a598543984e",
+          "coordinates_sha256": "a8208ee80c60dd2363ba09eaa7a83b25326a5e15e28b93825842c68c702da682",
+          "color_limits": [
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "frozen_inputs_sha256": {
+    "upc_grid_exact.csv": "6983471f842fe45857e2d264f68f27edfd8f3cd53de1b02162da763510ab2b59",
+    "compact_upc_conflict.csv": "974d904b695947b994a72cc1e93300ca4c6159b369076d17b99fd0b63c38035a",
+    "upc_two_targets.csv": "e67deeb06cd0b6d6a67bea66732a1ab31f0a7f3c125e3398f4bd4b8f308412eb"
+  },
+  "previews": [
+    "upc_conflict_before_166mm_color.png",
+    "upc_conflict_after_166mm_color.png",
+    "upc_conflict_before_166mm_gray.png",
+    "upc_conflict_after_166mm_gray.png"
+  ],
+  "output_sha256": {
+    "upc_conflict_before.pdf": "a93054a4cfe7d275a2b348a0773d71d0c3e37220b6b1fe9412117f28a9d96a93",
+    "upc_conflict.pdf": "cfaea65392db662182fd01689fe88c14f26f9cd228aaddfe83bb366633380825",
+    "UPC_before_after_166mm.pdf": "cfe960a00ef52cda225694a1c63fd22825a40484502c282bccb1eb5b0d7dec1c"
+  },
+  "matplotlib_version": "3.10.8",
+  "numpy_version": "2.3.5"
+}
