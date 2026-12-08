@@ -1,0 +1,79 @@
+{
+  "primary_method": {
+    "ceiling": 20,
+    "grid_points": 160801,
+    "safe_grid_points": 160801,
+    "coordinate_counts": [
+      401,
+      401
+    ]
+  },
+  "independent_method": {
+    "ceiling": 20,
+    "maximal_corner_count": 1,
+    "minimal_wrong_count": 74,
+    "all_wrong_count": 800,
+    "processed_wrong_vectors": 74
+  },
+  "exact_count_and_optimum_identity_parity": true,
+  "healthy_targets": 20,
+  "coherent_options_per_target": 20,
+  "excluded_damage_records": 40,
+  "fixed_forbidden_distance_vectors": 800,
+  "all_optimal_sets": [
+    {
+      "mask": 1048575,
+      "retained_count": 20,
+      "radius": [
+        909534987,
+        579394021,
+        8411111110
+      ],
+      "retained": [
+        "N15_M07_F10_K003_1.mat",
+        "N15_M07_F10_K003_2.mat",
+        "N15_M07_F10_K003_3.mat",
+        "N15_M07_F10_K003_4.mat",
+        "N15_M07_F10_K003_5.mat",
+        "N15_M07_F10_K003_6.mat",
+        "N15_M07_F10_K003_7.mat",
+        "N15_M07_F10_K003_8.mat",
+        "N15_M07_F10_K003_9.mat",
+        "N15_M07_F10_K003_10.mat",
+        "N15_M07_F10_K003_11.mat",
+        "N15_M07_F10_K003_12.mat",
+        "N15_M07_F10_K003_13.mat",
+        "N15_M07_F10_K003_14.mat",
+        "N15_M07_F10_K003_15.mat",
+        "N15_M07_F10_K003_16.mat",
+        "N15_M07_F10_K003_17.mat",
+        "N15_M07_F10_K003_18.mat",
+        "N15_M07_F10_K003_19.mat",
+        "N15_M07_F10_K003_20.mat"
+      ],
+      "coherent_exemplar_witnesses": {
+        "N15_M07_F10_K003_1.mat": "N15_M07_F10_K001_1.mat",
+        "N15_M07_F10_K003_2.mat": "N15_M07_F10_K001_1.mat",
+        "N15_M07_F10_K003_3.mat": "N15_M07_F10_K001_1.mat",
+        "N15_M07_F10_K003_4.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_5.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_6.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_7.mat": "N15_M07_F10_K001_1.mat",
+        "N15_M07_F10_K003_8.mat": "N15_M07_F10_K001_9.mat",
+        "N15_M07_F10_K003_9.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_10.mat": "N15_M07_F10_K001_8.mat",
+        "N15_M07_F10_K003_11.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_12.mat": "N15_M07_F10_K001_1.mat",
+        "N15_M07_F10_K003_13.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_14.mat": "N15_M07_F10_K001_5.mat",
+        "N15_M07_F10_K003_15.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_16.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_17.mat": "N15_M07_F10_K001_9.mat",
+        "N15_M07_F10_K003_18.mat": "N15_M07_F10_K001_4.mat",
+        "N15_M07_F10_K003_19.mat": "N15_M07_F10_K001_5.mat",
+        "N15_M07_F10_K003_20.mat": "N15_M07_F10_K001_8.mat"
+      }
+    }
+  ],
+  "interpretation": "Retrospective feasibility/retention oracle using held labels; not a fitted or deployed decision rule."
+}

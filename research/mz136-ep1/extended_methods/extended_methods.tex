@@ -1,0 +1,165 @@
+\documentclass[preprint,11pt,number,nopreprintline]{elsarticle}
+\input{preamble}
+\renewcommand{\thesection}{E\arabic{section}}
+\renewcommand{\thefigure}{E\arabic{figure}}
+\renewcommand{\thetable}{E\arabic{table}}
+\renewcommand{\theequation}{E\arabic{equation}}
+\renewcommand{\theproposition}{E\arabic{proposition}}
+\journal{Measurement: Sensors}
+\begin{document}
+\begin{frontmatter}
+\title{Extended Methods and Secondary Audits -- Exact feasibility and retention certificates for finite-library mechanical fault diagnosis under shared channel bounds}
+\author{Anonymous author(s)}
+\end{frontmatter}
+\ReviewLineNumbers
+This note provides secondary-apparatus protocols, retained-set audits and partial-measurement results supporting the main article. Its E-prefixed numbering is independent of the Supplementary Methods and the C-prefixed Technical Companion.
+
+For a represented target $t$, $A_t$ is the finite nonempty bag of desired-label squared-distance vectors; $W$ is the complete fixed set of forbidden vectors. A nonnegative radius $r$ retains $t$ if some $a\in A_t$ satisfies $a\preceq r$, and is safe if every $w\in W$ has a coordinate strictly above $r$. The family $\mathcal F$ contains all subsets of retained targets attainable by some safe radius; $M^*$ is its maximum cardinality and $\mathcal O$ its optimum subsets. The main article proves the coherent frontier, integer-grid retention ceiling and independent-entry stability boundary. The Supplementary Methods give the singleton test and retention-family inclusion proof.
+
+\section{Additional mathematical context}
+Positive exemplar bags and excluded singletons form an origin-anchored multiple-instance contract. This differs from the linear-separation model of recent multiple-instance learning \cite{dietterich1997,fuduli2022}. Efficient search-region construction, multiobjective enclosures and robust-feasibility radii provide related mathematical foundations \cite{daechert2017,eichfelder2023,goberna2022}; they do not establish apparatus-specific diagnostic performance. The present fixed-$W$ conflict covers specialize established diagnosis and maximum-feasible-subsystem constructions \cite{reiter1987,amaldi2003}. The full historical comparison remains in Technical Companion Section C6.3.
+
+\section{Conflict order, protected choices and external counterexamples}\label{sec:orderextended}
+\subsection{Conflict order and cross-context constraints}\label{sec:contexttheory}
+For a nonempty finite downward-closed family $\mathcal F$ on a ground set $H$, let $\mathcal D$ denote its inclusion-minimal infeasible subsets under fixed $W$. For $k\ge 1$ define
+\begin{equation}\label{eq:orderrelax}
+ \mathcal F_k=\{T\subseteq H:\ D\not\subseteq T\ \text{for every }D\in\mathcal D,\ |D|\le k\}.
+\end{equation}
+Then $\mathcal F\subseteq\mathcal F_{k+1}\subseteq\mathcal F_k$, and $\mathcal F_k=\mathcal F$ once all conflict orders are included: every infeasible finite set contains a minimal infeasible subset. Let $M_k$ and $\mathcal O_k$ be the relaxed maximum cardinality and its attaining sets. If $M_k=M^*$, then $\mathcal O\subseteq\mathcal O_k$, but equality of counts does not imply equality of optimum identities. Equality of optimum families, in turn, need not imply equality of the complete feasible families. These set-system implications motivate three distinct verification targets. Section~\ref{sec:external} supplies measured counterexamples to the reverse implications. Equivalently, for binary deletion indicators $z_t$, the complete conflicts give the minimum-cover formulation $\min\sum_{t\in H}z_t$ subject to $\sum_{t\in D}z_t\ge1$ for every $D\in\mathcal D$; the retained count is $|H|-\sum_t z_t$. A protected set imposes $z_t=0$ on its members. This is the standard conflict-cover complement \cite{reiter1987,amaldi2003}, with the fixed forbidden ledger kept intact. The supplementary audit solves this formulation independently for the measured full and truncated families.
+
+For a protected set $P_0\subseteq H$, let $b(P_0)=\max\{|T|:T\in\mathcal F,\ P_0\subseteq T\}$, with sentinel $-1$ if infeasible. Its relaxed counterpart $b_k$ satisfies $b_k\ge b$. Equality for every protected set is equivalent to complete-family equality because $b(P_0)\ge0$ exactly when $P_0\in\mathcal F$. Section~\ref{sec:external} gives measured failures of count-only and optimum-family-only verification.
+
+\subsection{Correct counts can conceal invalid retention sets}\label{sec:external}
+The bridge and tower ledgers test whether low-order conflicts recover exact retained sets as well as their optimum counts.
+
+\begin{table}[!htbp]\centering\small
+\caption{Conflict-order relaxation audit. The 42 individually impossible targets in Hell Z and 43 in Hell Y are removed before enumeration; false passes include all subset sizes. A false optimum is a maximum-cardinality relaxed set that fails the exact contract.}\label{tab:identityorder}
+\begin{tabularx}{\linewidth}{Yrrrrr}\toprule
+Panel / features & Order & Ceiling & Exact optima & False optima & False passes \\\midrule
+Hell Z / AR(5) & 3 & 8 & 3 & 1 & 56\\
+Hell Y / AR(5) & 3 & 6 & 3 & 3 & 33\\
+DAM6 / two-way & 3 & 8 & 3 & 1 & 16\\
+DAM6 / AR(5) & 2 & 4 & 1 & 0 & 1\\\bottomrule\end{tabularx}
+\end{table}
+
+In the first three rows of Table~\ref{tab:identityorder}, triple constraints recover the exact optimum count while retaining infeasible optimum sets; quadruple conflicts restore the full families. In the last row, pair constraints already recover the exact optimum family but admit one infeasible smaller set. Complete assignment checks block all 712 assignments of the five false optima and the smaller false set.
+
+Protected decisions expose a further consequence. Among exactly feasible protected sets, the equal-count relaxations overstate the maximum additional retention for 34 Hell-Z sets, 42 Hell-Y sets, 16 DAM6 two-way sets and three DAM6 AR(5) sets, by up to two records. In the last panel, protecting one healthy record gives a relaxed ceiling of three instead of two even though the unprotected optimum identities agree. Independent conflict-cover optimization corroborates the ten full ceilings and both protected ceilings for all 95 overstatement cases. These subset counts measure computational checks on dependent source panels.
+
+\subsection{Bridge and tower records}
+Hell Bridge v4 uses the literal P2\_SM\_Z and P2\_SM\_Y cohorts, ten processed 100 Hz recordings each, and 40 local acceleration channels \cite{hbdata,hbpaper}. Nonoverlapping 1,024-sample blocks yield demeaned least-squares AR(5) coefficients rounded at $10^{-6}$ \cite{hbar}. Per context, blocks 0--29 of the first healthy recording fit the model; block 30 is discarded; blocks 31--59 calibrate; the second healthy and all eight damage recordings remain held intact. Two medoids from the fit halves define the separate geometry library. The complete operating results, including poor damage rejection, remain in Technical Companion Section C5.1.
+
+LUMO uses all 60 public DAM3/DAM4/DAM6 example recordings and 18 acceleration channels per record \cite{lumodata,wernitz2022}. The first two chronological healthy DAM3-010 recordings fit the model, the next two calibrate; DAM4 is development transfer and DAM6 follows under frozen rules. The geometry library retains the same two actual fit recordings. Alongside AR(5), Welch log-band energies use 8192-sample periodic Hann windows, 4096 overlap and nine octave bands. For each orientation the $9\times9$ level-by-band array $X$ defines LogLevel ($X$), RowShape ($9X_{ij}-\sum_bX_{ib}$) and TwoWay:
+\[
+ Q_{ij}=81X_{ij}-9\sum_bX_{ib}-9\sum_aX_{aj}+\sum_{a,b}X_{ab}.
+\]
+This standard double-centering annihilates row-plus-column shifts. If $Q(X-Y)=0$, their difference is row-plus-column additive, proving the converse. Physical noise or environmental changes need not have that form, and constructing $Q$ uses multiple channels. All representations, frozen operating matrices and the failed DAM6 gate are retained in Technical Companion Sections C5.2 and C16.
+
+Environmental-normalization alternatives studied on LUMO are compared in the Technical Companion alongside the complete score audit \cite{romgens2024,romgens2025,moeller2025}.
+
+\subsection{Fixed forbidden sets, order truncation and protected ceilings}
+For target $i$ and coherent option $c$, denote its integer distance vector by $T_{ic}$. A selected join is safe exactly when each forbidden vector $w$ has at least one coordinate with $r_j<w_j$. Integer option branching retains these coordinate witnesses and provides direct radii. An independent binary formulation selects at most one option per target and requires, for every $w$, a coordinate at which every selected option is strictly smaller. Every returned radius is reconstructed and verified against the original vectors.
+
+The bridge families reduce to 18 individually possible targets per context; every subset is independently checked. The tower has ten healthy targets per panel, each with two options; direct ternary assignment enumeration (omit or choose either option) recovers its exact feasible masks. Minimal conflicts are infeasible masks with all immediate deletions feasible. For each conflict-order truncation, complete mask enumeration gives all relaxed and exact optima, false optima and false passing masks. For a protected mask $P$, a superset-maximum transform gives the exact maximum feasible cardinality containing $P$, corroborated by direct scans. An independent conflict-cover binary optimization reproduces all ten unprotected ceilings and both ceilings for all 95 protected overstatements. The complete 22-row ladders, 712 assignment blockers and 95 protected witnesses are in Technical Companion Section C16 and the empirical ledgers.
+
+The analogous fixed-reference LUMO decomposition yields $A/B/C=19/16/13$ for two-way contrasts and $9/4/3$ for AR(5), with full matrices and alternatives in the companion.
+
+\section{Coupled-substructure audit}\label{sec:ljextended}
+\subsection{Coupled-substructure scope}\label{sec:lj}
+The source contains healthy, J1 10\,mm cut, J2 10\,mm cut and withheld J1 5\,mm cut assemblies \cite{ljdata,vrtac2024}. Each state uses a different specimen, so specimen identity and damage state are confounded. The desired withheld-cut label is J1, not its severity. In the separate retrospective multi-exemplar audit, the two non-held repeats supply one or two actual representatives; the formerly calibrated repeat supplies the additional representative. The complete extraction and repeat partition follow.
+
+The central UPC and Ljubljana analyses preserve complete triaxial events or force-hash groups in each partition. Exemplars and calibration use separate records; evaluation targets stay outside their corresponding fits. Feasibility witnesses use adjudicated labels retrospectively. The coupled-substructure folds reuse acquisitions in different roles, and follow-up diagnostics were developed after earlier outcomes. The source-indexed partitions, feature formulae and source checks are in the source-admission protocols in this note and the Supplementary Methods.
+
+\subsection{Coupled-substructure records}
+The public Mendeley Data record \cite{ljdata} contains component A and B measurements and four assembly states described in the associated publication \cite{vrtac2024}. Source hashes, archive integrity and the complete component/assembly inventory are preserved in the Technical Companion and empirical archive. Component and assembly measurements are not pooled. The assembly inventory contains 60 healthy and 80 groups in each of three cut specimens, with 24 responses per group. Identical force bytes across the 24 response directions within a state/excitation/repeat block identify a common group, not necessarily an independently observed strike. No force hash crosses a state boundary. The physical independence of groups and acquisition timestamps cannot be inferred from hashes.
+
+The acquisition ledger records all source array hashes, coordinates, physical quantities and units. The 480 excitation/response geometries match across states. Records are one second long, sampled at 51,200 samples per second. A whole-record real fast Fourier transform (FFT) gives 1 Hz bin spacing; for each band $k=0,\ldots,33$ the extractor sums squared complex magnitudes over bins $360+10k$ through $369+10k$ for each response and its measured force separately. The denominator and numerator were positive and finite for all bands. The transfer feature is the decibel logarithm of their ratio, rounded to micro-dB integers. The independent extraction ledger verifies all 7,200 native force/response pairs against the source hashes. The stored array has shape $(4,20,4,24,34)$, with a separate Boolean validity mask for the absent healthy repeat 4. No padding record is evaluated. This feature is neither a measured modal parameter nor a pointwise complex frequency-response function (FRF).
+
+Table~\ref{tab:folds} fixes the repeat partition. Every fold's common radius squared is the maximum within-state template/calibration distance for each response direction over 60 state/excitation contexts. The primary held known groups total $3\times3\times20=180$, and held excluded-cut groups total $3\times20=60$. The fourth repeat contributes 40 represented and 20 excluded-cut groups. Fold 1 models are reused for the fourth-repeat predictions; no healthy fourth repeat is invented. Each recorded held group appears once in the primary/extra combined ledger. A physical acquisition can be a template or calibration record in another fold, so folds are not independent. The three cut states and healthy state correspond to four distinct specimens \cite{vrtac2024}.
+\begin{table}[htbp]\centering\caption{Repeat roles and held group counts. The excluded-cut state never enters templates or calibration.}\label{tab:folds}
+\begin{tabular}{lrrrrr}\toprule
+Fold or evaluation & Template & Calibration & Held & Known & Excluded \\\midrule
+1 & 1 & 2 & 3 & 60 & 20 \\
+2 & 2 & 3 & 1 & 60 & 20 \\
+3 & 3 & 1 & 2 & 60 & 20 \\
+Extra repeat & 1 & 2 & 4 & 40 & 20 \\\bottomrule\end{tabular}\end{table}
+
+The separate Ljubljana audit gives feasible represented-state ledgers for both one- and two-exemplar libraries, with two-exemplar frontiers of 16, 10 and 16 minimal vectors across folds. The 20 withheld-cut records and combined 80-record ledgers remain infeasible in every fold; three-target deletion-minimal conflicts suffice for the two-exemplar cases. Across both apparatuses, eight of the 60 declared ledgers are feasible and 52 infeasible. Independent sweeps or complete assignments corroborate every saved verdict, and 169 deletion witnesses establish the reported core minimality. These are finite-library existence results under all hard exclusions.
+
+The high-dimensional Ljubljana union ledgers attain 63/80 in all six fold/library settings: all 60 represented records and three withheld-cut records. Under the different contract requiring complete rejection of the withheld condition, all 60 represented records can be retained. In the location contract, 12--14 cut records per configuration are individually retainable with all 60 known records, but only three can be retained jointly. The sole nondominated count pair is $(60,3)$. With all forbidden vectors fixed, dropping the known-retention requirement cannot raise the cut count to four. Complete endpoint families agree across the six settings. Their 41 impossible singletons, 370 minimal pairs and 23 minimal triples demonstrate the difference between individual and joint feasibility; the exact masks and witnesses are in the companion.
+
+\subsection{Exact high-dimensional option-set branching}
+Index each true option by its record and exemplar. A search node $S$ is a surviving subset of the options, initially all of them. Its upper count is the number of distinct record identifiers in $S$; its join $p(S)$ is the coordinatewise maximum (zero for empty $S$). If the join is safe, it retains every option in $S$ and achieves that upper bound. Otherwise choose an admitted wrong vector $w\preceq p(S)$. A safe radius must exclude it in some coordinate $j$ with $w_j>0$. The child for that coordinate retains only $a\in S$ with $a_j<w_j$. Every safe descendant is covered by at least one child. Each child removes at least one option, since the join admits $w$; zero wrong vectors imply infeasibility. Children included in another child may be omitted. Any option removed by an ancestral cut remains excluded by a descendant's join. These properties prove the finite search coverage and the equality between a safe leaf's attained record mask and its node mask. Branch-and-bound may discard nodes whose count cannot improve an already attained bound. A computational cap must yield an explicit interval or failure, not an unsupported exact count.
+
+To enumerate all inclusion-maximal feasible record sets instead, prune a node only if its potential record mask is contained in an already verified feasible record mask. Save the safe join witnesses, retaining only inclusion-maximal masks. All attainable subsets are covered because of branch coverage and the pruning invariant. For a quota $u$, maximize represented-record count over saved masks retaining at least $u$ cut records. All minimal fixed-forbidden-ledger conflicts are generated by infeasible subsets having every single deletion feasible. This is not the full-target conflict definition (which deletes the corresponding wrong constraints as well). For a fixed target group, an independent assignment oracle exhausts coherent true options and tests their join against all forbidden vectors; for each wrong vector, bitwise OR of option masks identifies whether all of its coordinates are dominated. A zero feasible quadruple count rules out larger feasible cut groups by downward closure. Conditional on the zero feasible quadruple count, no higher minimal conflict is possible because each larger set contains an infeasible quadruple.
+
+For the 24 Ljubljana ledgers, the full-ledger perturbation bound was derived from the same rounding model as the earlier results using all 155,520 distance-entry occurrences. Exact search uses integer or rational-rank comparisons. The independent integer-rank mixed-integer linear program (MILP) corroborates all 24 nominal counts; each optimum radius is checked against the original integer constraints. Numerical solver corroboration is not a formal proof of the solver. The exact search supplies the combinatorial proof. In the six union cases the full-family endpoint equality certifies every protected quota, group feasibility verdict and minimal conflict throughout the declared entry box. The 20 withheld-cut records represent repeated measurements of one cut specimen, not 20 independent specimens.
+
+\section{External protocols and independent-evidence boundaries}\label{sec:externalsupp}
+Table~\ref{tab:evidence} distinguishes the physical units, evaluated panels and evidence roles. Each source addresses a particular restriction of the declared contract; the counts are not pooled diagnostic accuracy estimates. AR(5) denotes a fifth-order autoregressive representation.
+
+\begin{table}[!htbp]\centering\small
+\caption{External evidence roles. Repeated windows, speed pairs and directed target occurrences are dependent within their physical source. All results are archived, including unsuccessful operating transfers.}\label{tab:evidence}
+\begin{tabularx}{\linewidth}{L{.20\linewidth}L{.25\linewidth}Y}\toprule
+Source & Physical units and evaluated panel & Role and retained outcome \\\midrule
+Hell Bridge \cite{hbdata,hbpaper} & One bridge; 20 recordings, two contexts & Higher-order conflicts; healthy-retention ceilings 8/60 and 6/61 under damage exclusion. \\
+LUMO \cite{lumodata,wernitz2022} & One outdoor tower; 60 public recordings & Representation and protected-set audit; favorable geometry does not repair the failed frozen DAM6 operating gate. \\
+UPC jacket \cite{jacketdata,jacketpaper} & One scaled apparatus; 285 admitted recordings over three excitation settings & Frozen transfer rejects all 40 new healthy records; local coherent geometry gives 24/23/20 nested ceilings. \\
+Ottawa bearings \cite{ottawapaper,ottawadata} & Distinct reference and held bearing identities; 38 acquired records in pilot/follow-up & Nominal AR(5) rank pilot flags 0/8 damaged-stage and 0/6 healthy records; actual speeds differ. \\
+Saarland bearings \cite{saarpaper,saardata} & Three bearings; 24 triaxial records, four speeds & All-bearing ceilings 4/12/4/2/14 of 72 directed occurrences for five separately tested maps; no full four-speed separation. \\
+ROSS 2.3.0 \cite{rosscrack} & One simulated rotor; eight response cases & Cross-speed ceilings 0/4/2/2 of six directed targets; separate four-target time-step comparison fully retainable. \\
+\bottomrule\end{tabularx}\end{table}
+
+The five Saarland maps are root-mean-square (RMS), kurtosis, centroid in Hz, centroid divided by rotation frequency and band-energy fraction; ROSS uses the first four. The feature bandwidths and fault states differ, so their ceiling values are not comparative performance percentages. Additional operating conditions within an existing apparatus are distinct from new-specimen validation.
+
+\subsection{Rotational evidence and measurement-path limits}\label{sec:rotationsupp}
+The Ottawa nominal-context pilot separates nine healthy reference bearings from six held healthy bearings and four held bearings with two damage stages \cite{ottawapaper,ottawadata}. Actual first-row speeds span 1709--2190 rpm. Its AR(5) rank at level 0.10 flags 0/6 healthy and 0/8 damaged-stage recordings; nine references give minimum nonrandom rank 1/10, leaving 0.05 unresolved. The follow-up uses five additional bearing identities with differing bearing model and fault family. The combined 18 stage contrasts belong to nine bearings. Technical Companion Section C18.1 preserves every score comparison and the source identity partitions.
+
+Saarland supplies three bearings and operating/assembly metadata \cite{saarpaper,saardata}. The selected 24 triaxial recordings span four speeds, with one metadata-selected run/position/load combination per bearing. All 12 state pairs match recorded speed; healthy and damaged records occur on different days and worker differs for eight pairs. Six reciprocal speed-pair ledgers per bearing yield 72 directed target occurrences jointly, with context-specific templates and no self or cross-bearing matches. Technical Companion Section C18.3 gives all selection filters, feature definitions, quantization grids and ceilings. The recovered source audit verifies discrete sensitivity entries for the Dytran 3233A. The new expanded-uncertainty contribution is documented in the Supplementary Methods; recording-specific acquisition-chain linkage, native-CSV conversion and a complete propagated in-use uncertainty set remain unresolved.
+
+ROSS 2.3.0 supplies a separate damped Mayes-crack rotor simulation \cite{rosscrack}: depth ratios 0/0.1/0.2, 1200/1800 rpm and six acceleration channels from displacement differences. Six cases use 100 microseconds; healthy and depth-0.2 states at 1200 rpm also use 50 microseconds. The refinement comparison covers these two states only. Four scalar feature maps are tested separately. All settings, responses, numerical conditioning exclusions and exact subset checks are retained in Technical Companion Section C18.2. Neither simulated repetitions nor reciprocal speed targets are new physical specimens.
+
+\subsection{Interpretation and remaining evidence limits}
+The measurement uncertainty interface and the recovered calibration contribution are stated in the main article and Supplementary Methods. Evaluation-label-based thresholds and radius witnesses remain retrospective. Source panels, repeated records and reciprocal speed targets do not constitute independent populations. Archived feature-access counts do not measure physical acquisition time or energy. New healthy evaluation under documented metrological conditions remains a requirement for prospective deployment.
+
+The Technical Companion preserves alternative affine feature libraries, interface-rank tests, all source-specific operating failures, rotational-speed stress tests, computational caps and exact replay checks.
+
+\section{Partial-measurement and score-reference results}\label{sec:stopdetail}
+Let $J$ denote the full channel index set and $S\subseteq J$ the observed channels. For candidate channel balls $B_{ij}=\{z:\|z-c_{ij}\|^2\le R_j\}$, let $\mathcal C_S$ retain candidates compatible on observed channels $S$, let $L_S$ be their labels, and let $\mathcal M=\bigcup_i\prod_jB_{ij}$. Adding channels can only shrink the candidate set.
+
+\begin{proposition}[Conditional separation]\label{prop:sep}
+For every cross-label pair $(i,k)$, suppose some $j\in S$ has $B_{ij}\cap B_{kj}=\varnothing$. Then $|L_S(y)|\le1$ for all observations. If also $y\in\Mset$, then $L_S(y)=L_J(y)$ and this set has exactly one label.
+\end{proposition}
+\begin{proof}
+Two candidates with different labels cannot both satisfy the separating channel. If $y\in\Mset$, at least one candidate satisfies the full measurement and therefore the partial measurement. Since $L_J\subseteq L_S$, both label sets must equal its singleton label. The membership premise cannot be inferred from the separation design.
+\end{proof}
+For equal closed radii the exact separation test is
+\begin{equation}\label{eq:sep}
+ B_{ij}\cap B_{kj}=\varnothing\quad\Longleftrightarrow\quad \norm{c_{ij}-c_{kj}}^2>4R_j.
+\end{equation}
+The strict inequality matters: equality permits the midpoint. If separation fails on every channel, a product of midpoint vectors is a shared modeled transcript. It is not necessarily a physically realizable signal.
+
+\begin{proposition}[Exact stopping under unrestricted completion]\label{prop:stop}
+Assume a nonempty finite catalog, nonempty bounded channel balls, and that an unobserved feature coordinate can take any value in its Euclidean space of positive dimension, independently of the choices on other unobserved channels (the completion space is the full Cartesian product $\prod_{j\notin S}\mathbb R^{p_j}$). At any proper subset $S\subsetneq J$, a decision to stop can be uniformly exact for the full compatibility set over all completions of the observed transcript if and only if $\Cset_S=\varnothing$.
+\end{proposition}
+\begin{proof}
+The empty case follows from set inclusion. Otherwise choose $i\in\Cset_S$. A completion that uses $c_{ij}$ on every unobserved channel retains $i$. A second completion takes a value outside the finite union of bounded balls on one unobserved channel; it eliminates every candidate. The completions have the same observed features but different full sets, indeed different empty/nonempty outcomes. No decision using only that transcript can be exact for both. The argument also applies to a stopping transcript reached by adaptive channel selection.
+\end{proof}
+Thus, when exact reproduction is required for every unrestricted completion and no further membership premise is available, the reference-preserving policy updates $\Cset_S$, stops immediately when it is empty, and otherwise completes the read. A singleton is not a reason to stop unless an additional guarantee such as full-model membership is supplied. The proposition is conditional on an unrestricted completion space; physical constraints that restrict completions can permit additional valid stopping conditions.
+\subsection{Matched score comparators and an identity}\label{sec:baselines}
+Define normalized squared distances $z_{ij}=d_{ij}/R_j$. For nonempty $S$ and positive radii, the compatibility rule with cutoff $b\ge0$ is the complete sublevel set of a max score,
+\begin{equation}\label{eq:maxid}
+ \mathcal C_S(b)=\{i:\max_{j\in S}z_{ij}\le b\},\quad
+ \mathcal C_S(b)=\varnothing\iff\min_i\max_{j\in S}z_{ij}>b .
+\end{equation}
+A nearest-max rule returns the minimizers if the minimum does not exceed $b$, and the empty set otherwise. It may discard compatible candidates, but has the identical rejection test at every nonempty prefix. Under the same order and cutoff, an empty-only compatibility rule and a nearest-max rejection rule therefore read precisely the same channels. This identity is essential to interpreting a read-count advantage over nearest-sum.
+
+The nearest-sum comparator uses $s_i(S)=\sum_{j\in S}z_{ij}$; a forced nearest rule minimizes the full score, while nearest-sum with rejection returns all minimizing ties only if the full minimum is no larger than its calibration-derived cutoff. Partial sums are nondecreasing, so rejection is exact as soon as $\min_i s_i(S)$ exceeds that cutoff. Otherwise the comparator completes the read before returning a minimizing set. Comparators preserve their \emph{own} full references; equivalence to a different reference is not implied. Both the correct unique count and rejected/ambiguous counts are reported rather than only accuracy among accepted records.
+
+On Ljubljana, minimum separating menus disagree with the full reference on 36/300 records, although all 36 partial singleton labels agree with the source labels. Empty-only replay preserves all 300 full sets using 4,722/7,200 archived channel reads. At a fixed UPC calibration admission of 39/48 per node, compatibility and nearest-sum use 556 and 697 axis reads; nearest-max has exactly the same rejection prefixes and reads as compatibility. The proofs are given here; complete outcomes and all fixed settings remain in Technical Companion Sections C2.7--C2.8 and C4.4--C4.7. These counts quantify archived feature access under each declared full reference.
+
+\section{Reproduction and archived navigation}
+The unchanged \href{https://github.com/shaikhamalkawi-ux/56H5-MZ/blob/3e1db2b51b41d5af60c7d0ec084e563906144056/research/mz135-ep9/technical/technical_companion.pdf}{Technical Companion} retains the complete original experiment matrices and C-prefixed mathematical account. This note supplies the detailed secondary analyses outside the journal reading path. Exact integer arrays, protected masks and assignment witnesses remain in their archived result files. The essential UPC integer witness and physical-uncertainty assumptions remain in the journal Supplementary Methods. The accompanying repository release provides the calibration-component calculations and amended external-bearing protocol, with their source records and executable checks.
+
+\input{extended_refs}
+\end{document}

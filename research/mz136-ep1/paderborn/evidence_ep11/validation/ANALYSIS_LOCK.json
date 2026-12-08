@@ -1,0 +1,55 @@
+{
+  "project": "56H5 / MZ135-EP11 candidate",
+  "study_id": "PADERBORN_NOMINAL_SPECIMEN_HOLDOUT_R0",
+  "locked_at_utc": "2026-12-08T04:02:44Z",
+  "status_at_lock": "PRIMARY-METADATA ADMITTED; RAW SIGNALS NOT EXTRACTED OR ANALYZED",
+  "claim_scope": "External retrospective validation on an additional physical test rig with a prespecified analysis; not prospective data collection, field validation, calibration certification or population accuracy estimation.",
+  "source": {
+    "institution": "Chair of Design and Drive Technology, Paderborn University",
+    "official_page": "https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter",
+    "official_archive_root": "https://groups.uni-paderborn.de/kat/BearingDataCenter/",
+    "primary_paper": "https://mb.uni-paderborn.de/fileadmin-mb/kat/PDF/Veroeffentlichungen/20160703_PHME16_CM_bearing.pdf",
+    "licence": "CC BY-NC 4.0 for dataset; preserve attribution and noncommercial restriction",
+    "metadata_observed_before_lock": "Official pages, primary paper apparatus/condition/specimen descriptions, archive names/sizes, K001 HTTP HEAD and first1024-byte RAR signature/range response. No MAT signal or feature/decision result was inspected. The source article's previously published classifier results were visible; this is not a blinded benchmark.",
+    "newness_check": "No Paderborn numerical analysis or source appears in the current EP10 reading/source/technical companion, preserved EP9 evidence package or scoped H5 evidence-folder inventory inspected in this round. This is an evidence-bounded archive check, not a claim to know every historical file ever created. IMS was found in prior H5 history and excluded as a new source."
+  },
+  "selection": {
+    "operating_context": "N15_M07_F10",
+    "nominal_speed_rpm": 1500,
+    "nominal_load_torque_Nm": 0.7,
+    "nominal_radial_force_N": 1000,
+    "selection_basis": "The original paper's nominal setting0; first three ascending healthy IDs allocated by role, plus first ascending source-listed natural outer-ring and inner-ring damage IDs. No outcome-dependent selection.",
+    "reference_bearings": ["K001"],
+    "calibration_bearings": ["K002"],
+    "held_healthy_bearings": ["K003"],
+    "held_exclusion_only_bearings": ["KA04", "KI04"],
+    "repeat_ids": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+    "unit_of_independence": "Bearing identity: one reference, one calibration and three held bearings. Twenty recordings per bearing are clustered repeat measurements, not twenty independent specimens. One new rig, not five rigs.",
+    "damage_scope": "KA04 and KI04 are source-labeled natural damages caused by accelerated lifetime tests; both are unrepresented/exclusion-only because the reference library is healthy-only. No damage-label classification is attempted."
+  },
+  "representation": {
+    "channels": ["phase_current_1", "phase_current_2", "vibration_1"],
+    "sampling_hz": 64000,
+    "record_use": "Each complete source MAT record; no windows, overlap, resampling, filtering, frequency-band selection, clipping, amplitude normalization or crop. All three primary signals must be finite and have a common sample count; source nominal duration approximately4seconds is checked and discrepancies reported.",
+    "features": "Mean-centered whole-record least-squares AR(5), using lagged design columns y[5-l:N-l] for l=1..5 and response y[5:N]. This feature definition and 1e-6 quantization are inherited from the admitted Ottawa/Jacket analyses.",
+    "primary_solver": "numpy.linalg.lstsq with rcond=None; require reported rank5 and finite coefficients.",
+    "independent_solver": "scipy.linalg.lstsq with LAPACK gelsy; require rank5 and the same rounded integer coefficient vector. Record singular values/condition and numerical solver difference. A mismatch is a feature-admission HOLD, not a reason to tune rcond/order/grid after test inspection.",
+    "quantization": "numpy.rint(coefficient*1e6), nearest-even, stored as Python exact integers; squared distances are exact sums of squared integer differences.",
+    "bounds": "No arbitrary coefficient cap or synthetic replacement. A nonfinite, rank-deficient, missing, inconsistent-channel or solver-parity-failing record is reported and prevents a complete primary endpoint claim; no automatic exclusion or substitute bearing."
+  },
+  "frozen_rule": {
+    "exemplars": "All20 complete K001 records, with one coherent three-channel exemplar per record; no centroid, medoid selection or per-channel mixing.",
+    "channel_scale": "s_j = max over all K001 reference pairs of squared AR5 integer distance in channel j. Require every s_j>0. These scales use reference data only and preserve the inherited within-reference maximum-distance normalization principle.",
+    "score": "q(y) = min over complete reference exemplar i of max over channels j of d_ij(y)/s_j. Fractions are exact; the minimum is outside the maximum so a single exemplar must pass every channel.",
+    "threshold": "lambda = max q(y) over all20 K002 calibration records. Frozen squared channel radii are R_j=lambda*s_j. Retain healthy iff q(y)<=lambda; reject otherwise. Equality is retained; no score threshold is selected from held data.",
+    "interpretation": "This prespecified finite-library calibration procedure is tested descriptively. With one calibration bearing, no exchangeability coverage or specimen-population false-alarm guarantee is asserted."
+  },
+  "endpoints": {
+    "primary_frozen": "Report every held-record score and decision, healthy retained/rejected counts for K003, and damage rejected/accepted counts separately for KA04 and KI04. Report both numbers of records and independent bearing identities. No confidence interval treating repeats as independent trials.",
+    "secondary_retrospective_contract": "Use K003's20 records as represented healthy targets, each with20 coherent K001 options. Use all KA04/KI04 damage-to-K001 distance vectors as one fixed forbidden ledger W, including every damage record regardless of which healthy records are retained. Compute maximum attainable healthy retention by free nonnegative three-channel radii under all hard exclusions; report exact witness radius and retained identities. This oracle uses held truth and is strictly ex post, not a deployed threshold or diagnostic accuracy.",
+    "verification": "Primary exact critical-value two-coordinate sweep with greatest safe third coordinate, corroborated by independent maximal-safe-corner enumeration. Directly verify all returned witnesses against the full unpruned ledger, all count maxima, and optimal masks when enumerated. Compare frozen behavior with oracle possibility without retuning the frozen rule.",
+    "failure_policy": "Retain all negative/zero/unresolved results. If raw acquisition or feature admission fails, publish an acquisition/admission HOLD with exact missing files and no invented endpoint. Do not add a favorable feature map, operating context, bearing or split after observing results."
+  },
+  "physical_uncertainty_gate": "The source documents instrument models and a current-transducer accuracy specification, but no serial-linked complete in-use uncertainty model has been admitted. No physical robustness radius is claimed from this experiment.",
+  "no_inference": ["No prospective campaign", "No calibrated sensor guarantee", "No human-independent review", "No population-level diagnostic accuracy", "No equality between100recordings and100independent bearings", "No model superiority claim", "No retrospective oracle promoted to frozen operating performance"]
+}

@@ -1,0 +1,41 @@
+{
+  "project": "56H5 / MZ135-EP11 candidate",
+  "study_id": "PADERBORN_NOMINAL_SPECIMEN_HOLDOUT_R1_AMENDED",
+  "written_at_utc": "2026-12-08T04:22:56.076142+00:00",
+  "original_analysis_lock_sha256": "34a62766b01778bd2c95858d3867930d684892fa85eaebec48235ca8adadb33c",
+  "original_version_status": "R0 HOLD retained with original code, lock, log and 99 admitted feature records",
+  "reason": "The original parser estimated duration from array length divided by the source nominal64000Hz. K002_18 has278265 samples but its shared native X axis spans3.9999974336688955s. Source exports have varying point counts and nonuniform HostService increments. The original N/fs duration inference was unsupported for these exports.",
+  "source_evidence_sha256": {
+    "K002_18_SOURCE_DISCREPANCY.json": "f99335c701a7354ba9a889ef5e743307ae9bb7619f1a0accdec981863e52e56b",
+    "results/SOURCE_SCHEMA_AUDIT.json": "5ca9d6df5744df4d1b5c7848955521bb6c1aa398924d969d30430b67b65cba86",
+    "R0_HOLD/HOLD_SUMMARY.json": "68eb9544f1d7f0aaa8312ae533006a20561cb096e22d1fa583f7183aa66a344d"
+  },
+  "independent_source_reading": "Parent investigator read five original bearing MAT examples including K002_18; results saved in review_ep11/PADERBORN_TIME_AXIS_SECOND_READING.json. Mathematics committee reviewed sample-index AR and source metadata independently.",
+  "approved_scope": "Parent investigator approved this duration-admission correction before decision outcomes, on source evidence, with all R0 evidence preserved.",
+  "exposure_before_amendment": {
+    "original_source_files_acquired": 100,
+    "AR_feature_records_computed_and_written": 99,
+    "held_feature_records_in_that_file": 60,
+    "features_available_not_claimed_blinded": true,
+    "frozen_scale_or_threshold_computed": false,
+    "held_q_score_or_decision_computed": false,
+    "exact_retention_ceiling_computed": false,
+    "public_historical_benchmark_results_visible": true
+  },
+  "only_scientific_admission_change": "Use the common native X axis to require finite strictly increasing time coordinates, equal selected-channel/X lengths and one shared valid XIndex, then3.9<=X[-1]-X[0]<=4.1 seconds. Replace the N/64000 duration test only.",
+  "clarified_representation": "Whole-record sample-index AR(5) on original ordered exports. The source nominal64kHz rate is metadata, not proof of uniform or calibrated physical-clock increments. Native HostService time is used only for the source duration check.",
+  "unchanged": [
+    "All100 source recordings and five specimen identities",
+    "Nominal operating context",
+    "Three selected source channels",
+    "All original samples; no crop, deletion, imputation, resampling or filtering",
+    "Mean-centering, AR order5, least-squares solvers, rank/finiteness/parity gates and1e-6 coefficient grid",
+    "Complete coherent K001 exemplar library",
+    "Reference-only scale, calibration-only threshold, min-exemplar/max-channel score",
+    "Held K003, KA04 and KI04 outcomes",
+    "Complete fixed800-vector forbidden ledger and exact retention oracle",
+    "All negative outcomes retained"
+  ],
+  "output_version": "Write results_R1; never overwrite R0_HOLD. Label every reported result R1 amended. Rename source-rate metadata field to nominal_source_sampling_hz without altering data or calculations.",
+  "no_physical_uncertainty_claim": true
+}

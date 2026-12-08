@@ -1,0 +1,41 @@
+\usepackage[a4paper,margin=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,tabularx,array,graphicx,xcolor,caption,enumitem,hyperref}
+\usepackage{float}
+\definecolor{ink}{HTML}{172D42}
+\definecolor{accent}{HTML}{236B76}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=accent,pdfauthor={}}
+\setlength{\parindent}{1em}\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\newtheorem{proposition}{Proposition}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Cset}{\mathcal{C}}
+\newcommand{\Mset}{\mathcal{M}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\allowdisplaybreaks[1]
+% Keep figures near their discussion and avoid sparse float-only pages.
+\renewcommand{\topfraction}{0.90}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{5}
+
+% Number the review prose continuously; define NoReviewLines before input to disable.
+\usepackage{lineno}
+\setlength{\linenumbersep}{7pt}
+\renewcommand\linenumberfont{\normalfont\scriptsize\sffamily}
+\newcommand{\ReviewLineNumbers}{\ifdefined\NoReviewLines\else\linenumbers\fi}
+
+% Preserve the requested empty title-page footer across elsarticle releases.
+\makeatletter
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty\let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+% Allow difficult URL and exact-rational lines to reflow within the text width.
+\setlength{\emergencystretch}{2em}

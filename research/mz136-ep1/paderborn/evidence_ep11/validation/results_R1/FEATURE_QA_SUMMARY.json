@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "source_recordings": 100,
+  "AR_fits": 300,
+  "coefficient_coordinates": 1500,
+  "previously_computed_R0_feature_records": 99,
+  "previously_computed_R0_channel_rows": 297,
+  "all_previous_raw_hashes_and_integer_AR_coefficients_unchanged": true,
+  "least_squares_reported_ranks": [
+    5
+  ],
+  "condition_2_min": 1.2427821688533338,
+  "condition_2_max": 71.43059043797854,
+  "independent_solver_max_abs_difference": 3.164135620181696e-15,
+  "finite_recorded_coefficients": true,
+  "unique_numeric_source_channel_hashes": 300,
+  "interpretation": "Two numerical solvers agree on rounded coefficients and rank reports. This is not a rigorous floating-point interval bound or an in-use sensor calibration."
+}

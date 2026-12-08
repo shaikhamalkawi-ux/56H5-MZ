@@ -1,0 +1,17 @@
+{
+  "source_csv_sha256": "a5d5a612e809385a67c1c75929048783425074eb0e57b2a9e5c24187abc4bf59",
+  "design_lock_sha256": "1b155abd17974b795eaea0444ae84bb764654ca9b66872b1ffd316ab2e9e66f4",
+  "script_sha256": "07810325361eadf770a38181d79925aa263edd89520b205fc80296c8ad8b5b4b",
+  "source_certificate_sha256": "9e58f1887363b966a027e579ae1f7aadfd78790d12f19b41f38e1111f6a5a39c",
+  "source_points": 30,
+  "propagated_calibration_points": 24,
+  "boundary_holds": 6,
+  "exact_rational_interval_endpoints": true,
+  "arithmetic_assertions": "PASS",
+  "component_admission": "KEEP_CALIBRATION_PARAMETER_COMPONENT_ONLY",
+  "complete_in_use_physical_error_set": "HOLD",
+  "csv_voltage_or_acceleration_conversion": "NOT_PERFORMED",
+  "raw_signal_access_or_rerun": "NONE",
+  "diagnostic_outputs_changed": 0,
+  "confidence_scope": "Certificate statement for calibrated parameters only; no simultaneous coverage or hard bound inferred"
+}

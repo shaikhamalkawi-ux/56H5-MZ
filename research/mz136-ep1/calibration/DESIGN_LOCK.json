@@ -1,0 +1,41 @@
+{
+  "project": "56H5 / MZ135-EP11",
+  "scope": "Source-faithful calibration-component closure; no new diagnostic validation",
+  "date": "2026-12-08",
+  "source_certificate_sha256": "9e58f1887363b966a027e579ae1f7aadfd78790d12f19b41f38e1111f6a5a39c",
+  "source_archive_sha256": "881dccff3f466fe903c87e4c120f26cd81cd683532903bfd17a2031ee2767435",
+  "source_record": "https://zenodo.org/records/15376390",
+  "source_member": "Metadata/Acceleration-Sensor_Calibration-Certificate.pdf",
+  "transcription": "Two independent AI-assisted visual readings agreed; OCR was poor and not used as the factual authority. No human metrological verification is claimed.",
+  "admitted_uncertainty_frequency_ranges_hz": [
+    {"printed_range": "1-20", "relative_expanded_percent": "2.1"},
+    {"printed_range": "20-100", "relative_expanded_percent": "1.9"},
+    {"printed_range": "100-2500", "relative_expanded_percent": "1.5"},
+    {"printed_range": "2500-10000", "relative_expanded_percent": "2.8"}
+  ],
+  "coverage_factor": "2",
+  "certificate_stated_confidence_percent": "95",
+  "boundary_policy": "For quantitative propagation use only tabulated frequencies strictly inside one printed range. Leave uncertainty assignment at the overlapping printed boundaries 20 Hz and 100 Hz HOLD; do not silently select a favorable percentage.",
+  "calculations": [
+    "Sensitivity expanded contribution U_S = S_hat * U_relative",
+    "Standard contribution u_S = U_S / k",
+    "Calibration-parameter interval S_hat * [1-U_relative, 1+U_relative]",
+    "Conditional reciprocal sensitivity factor S_hat/S in [1/(1+U_relative), 1/(1-U_relative)]",
+    "Conditional square of that factor for a common scalar RMS-difference channel"
+  ],
+  "invariants": [
+    "Do not apply calibration corrections to the CSV records without verified native units and acquisition scaling",
+    "Do not compare Saarland calibration percentages directly with the UPC 0.46% distance-entry boundary",
+    "Do not turn stated confidence or expanded uncertainty into a deterministic physical error bound",
+    "Do not assign joint coverage to multiple axes/frequencies or all records from marginal certificate statements",
+    "Do not infer a broadband transfer envelope or phase response between tabulated frequencies",
+    "No original diagnosis, retention ceiling, feature value or frozen test result changes"
+  ],
+  "planned_outputs": [
+    "CALIBRATION_COMPONENTS.csv",
+    "CALIBRATION_BOUNDARY_HOLDS.csv",
+    "CALIBRATION_COMPONENT_QA.json",
+    "TRACEABILITY_GATES.csv",
+    "GAIN_STRUCTURE.md"
+  ]
+}

@@ -1,0 +1,4 @@
+bearing,role,physical_bearings,recordings,retained,rejected
+K003,held_healthy,1,20,20,0
+KA04,held_exclusion_only,1,20,0,20
+KI04,held_exclusion_only,1,20,0,20

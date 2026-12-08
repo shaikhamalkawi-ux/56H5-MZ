@@ -1,0 +1,58 @@
+% EP11 mathematical committee proposal. This is a consequence of the existing
+% order argument, not a claim of a new general robust-optimization theorem.
+\paragraph{Common gain: adaptable and fixed radii}
+The existence of a suitable radius after changing units is different from the
+existence of one radius valid before the gain is known. Suppose all true and
+forbidden squared distances are multiplied by the same factor
+$\lambda\in[\lambda_-,\lambda_+]$, where
+$0<\lambda_-\le\lambda_+<\infty$. The reference library, labels and forbidden
+requirements remain fixed. For each realized $\lambda$, the map
+$r\mapsto\lambda r$ preserves every attainable retained set. In contrast,
+one nonnegative radius that retains every represented target and excludes
+every forbidden vector for all $\lambda$ exists precisely when
+\[
+ \operatorname{Feas}(\lambda_+ A,\lambda_- W)
+ \quad\Longleftrightarrow\quad
+ \lambda_-\Gamma>\lambda_+,
+\]
+where $\operatorname{Feas}$ means that the displayed finite-library contract
+has a radius witness and $\Gamma$ uses the nominal ledger. This is a direct
+specialization of the existing monotonicity argument.
+
+To prove the first equivalence, a uniform radius must retain the true options
+at $\lambda_+$ and exclude all wrong vectors at $\lambda_-$. Conversely, a
+radius meeting those two requirements works at every intermediate gain:
+the true options only become smaller and the forbidden vectors only become
+larger relative to their respective limiting requirements. The bottleneck
+ratio for this auxiliary ledger is
+$(\lambda_-/\lambda_+)\Gamma$, which proves the strict inequality. The two
+limiting requirements concern different allowed realizations of the same
+fixed radius; their simultaneous occurrence in a physical recording is not
+assumed.
+
+For example, the constructed one-channel ledger $A_1=\{1\}$,
+$W=\{2\}$ and $\lambda\in[1,4]$ is feasible at every gain, using
+$r=\lambda$. A fixed radius would instead require $r\ge4$ and $r<2$, so
+none exists. These squared distances are realizable by a zero target feature
+and reference features $1$ and $\sqrt2$, all multiplied by a signal gain
+$g\in[1,2]$, with $\lambda=g^2$. This illustration contains no measured
+uncertainty values.
+
+When $\lambda_-=\lambda_+$, the condition reduces to $\Gamma>1$.
+Equality $\lambda_-\Gamma=\lambda_+$ is infeasible because candidate
+acceptance is weak and wrong exclusion is strict. The nominal conventions
+for zero and infinite ratios remain in force: a zero forbidden vector makes
+the contract infeasible; an empty forbidden set gives $\Gamma=+\infty$.
+If no represented targets are present, the empty join is zero and the
+criterion reduces to whether zero excludes the forbidden set. A missing
+desired-label exemplar for a represented target remains a library-admission
+failure, not an exclusion-only target.
+
+The interval above is a stipulated uncertainty set for a constant common
+gain, not an interpretation of an expanded-uncertainty certificate as a hard
+bound. Frequency-dependent response, gain changes within a record,
+record-specific scaling of non-invariant features, re-quantization and a
+fixed previously fitted operating threshold need their declared models.
+The condition establishes existence of a uniform radius under the stated
+model; it does not certify the radius currently deployed or prospective
+diagnostic accuracy.

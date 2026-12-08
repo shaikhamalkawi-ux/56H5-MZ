@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "production_source_sha256": "0ace5db7994a8569bd7d9f74181773dd010e53cb4b880498e47899da8617cd1f",
+  "scope": "Constructed three-channel nonnegative integer ledgers only; no raw MAT, extracted measured features or held outcomes read.",
+  "method": "Exact direct full integer grid compared with both production algorithms",
+  "random_seed": 20261208,
+  "random_constructed_cases": 1000,
+  "named_boundary_cases": {
+    "zero_forbidden_infeasible": {
+      "ceiling": -1,
+      "optimal_masks": []
+    },
+    "zero_true_positive_wrong": {
+      "ceiling": 1,
+      "optimal_masks": [
+        1
+      ]
+    },
+    "empty_forbidden": {
+      "ceiling": 2,
+      "optimal_masks": [
+        3
+      ]
+    },
+    "strict_equality_excluded": {
+      "ceiling": 0,
+      "optimal_masks": [
+        0
+      ]
+    },
+    "two_optimal_identities": {
+      "ceiling": 1,
+      "optimal_masks": [
+        1,
+        2
+      ]
+    },
+    "coherent_relaxation_failure": {
+      "ceiling": 1,
+      "optimal_masks": [
+        1,
+        2
+      ]
+    },
+    "dominated_and_duplicate_wrong": {
+      "ceiling": 2,
+      "optimal_masks": [
+        3
+      ]
+    },
+    "third_coordinate_zero_cut": {
+      "ceiling": 1,
+      "optimal_masks": [
+        1
+      ]
+    },
+    "positive_third_coordinate_cut": {
+      "ceiling": 1,
+      "optimal_masks": [
+        1,
+        2
+      ]
+    }
+  },
+  "checked_outputs": [
+    "maximum retained count",
+    "all optimal retained masks"
+  ],
+  "coherent_score_counterexample": {
+    "correct_score": 4,
+    "mixed_score": 1,
+    "threshold": 2,
+    "correct_decision": "REJECT"
+  },
+  "not_a_proof_or_physical_validation": true
+}

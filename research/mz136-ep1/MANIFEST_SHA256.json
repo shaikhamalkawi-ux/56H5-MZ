@@ -1,0 +1,487 @@
+{
+  "release": "MZ136-EP1",
+  "date": "2026-12-08",
+  "scope": "Actual public payload; excludes this manifest. Historical inner manifests are preserved and two log path redactions are documented separately.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5894,
+      "sha256": "7b1c042f11184738976dc1043edb3b87a12a79391b0ee747a0b6f2894dadb12f",
+      "git_blob_sha1": "53e6cad07ac409950864fe750ad61d533afed160"
+    },
+    {
+      "path": "RIGHTS_AND_ATTRIBUTION.md",
+      "bytes": 2439,
+      "sha256": "3f1d7faa63fd2192385bd9fe693824ed653c7ce4396b1387102a0c654ccf48cf",
+      "git_blob_sha1": "ce8a8c180039e577fd7a089b8333e383f15b271a"
+    },
+    {
+      "path": "calibration/CALIBRATION_BOUNDARY_HOLDS.csv",
+      "bytes": 548,
+      "sha256": "9e06e5988bfe41d2318ca58c7e881ebd2d3d5a66a588736d93b123f89e52bc2a",
+      "git_blob_sha1": "06d49597dc9ed31bbd55731c8bda00827eea1b19"
+    },
+    {
+      "path": "calibration/CALIBRATION_COMPONENTS.csv",
+      "bytes": 8832,
+      "sha256": "2007c6a3cb523d0ede95602e6be44d38bc477e3b27ff1c71474b5bb239a2f436",
+      "git_blob_sha1": "93bc7decdf57cd0772d294fc07693fa3cce39614"
+    },
+    {
+      "path": "calibration/CALIBRATION_COMPONENT_QA.json",
+      "bytes": 918,
+      "sha256": "9e3d0db74425381bb0e8a4029cd0b8178e32ff0d04a104f57d147a945dbf82c1",
+      "git_blob_sha1": "cd5c4239773e3e75203bfa7641e9bd7ebbfb64b8"
+    },
+    {
+      "path": "calibration/COMMON_GAIN_NOTE.tex",
+      "bytes": 3360,
+      "sha256": "6a9ce5c5cef2b7d904777bc6b51da17c3f6ae1f706e61cbc90871aa1ce3280d3",
+      "git_blob_sha1": "8ee74215892a9d3db87165efc75f8e6a59ee8394"
+    },
+    {
+      "path": "calibration/COMMON_GAIN_QA.json",
+      "bytes": 2278,
+      "sha256": "117010c7b0736f5f00c5eff723d71716a16200817d971d1607a701225c2e5941",
+      "git_blob_sha1": "2e3531a834ba2f5aa7b1df50334793643008987b"
+    },
+    {
+      "path": "calibration/DESIGN_LOCK.json",
+      "bytes": 2555,
+      "sha256": "1b155abd17974b795eaea0444ae84bb764654ca9b66872b1ffd316ab2e9e66f4",
+      "git_blob_sha1": "11398dec72b9208fe96d6a153e6ed980551abcfd"
+    },
+    {
+      "path": "calibration/GAIN_STRUCTURE.md",
+      "bytes": 3804,
+      "sha256": "8f017cea8f551768189820bd352f67cb7231cbcc900c4c8cee49b213413d72f6",
+      "git_blob_sha1": "fc88ad7cd22cf2603e35d4771eab47460d24e104"
+    },
+    {
+      "path": "calibration/README.md",
+      "bytes": 2369,
+      "sha256": "d2fbea124fe8d15f922d78b1d2b21850245c340d3a231d585602c3314dba57e1",
+      "git_blob_sha1": "c8321224ee8b88f5e2d689e64a3c1a82f0eb0f0b"
+    },
+    {
+      "path": "calibration/TRACEABILITY_GATES.csv",
+      "bytes": 3309,
+      "sha256": "7f72128d846a016ab49b5031956e38b5db6f46bc67c8882f2ade7eebe333f164",
+      "git_blob_sha1": "a2f67897f039e94f2ac341a08adc4a16f12376fa"
+    },
+    {
+      "path": "calibration/calibration_components.py",
+      "bytes": 4022,
+      "sha256": "07810325361eadf770a38181d79925aa263edd89520b205fc80296c8ad8b5b4b",
+      "git_blob_sha1": "5d4bc4b337765d7fe2c4943132a73939b48f4bda"
+    },
+    {
+      "path": "calibration/check_common_gain.py",
+      "bytes": 4152,
+      "sha256": "9d056d757cd6ae59a3f305ea86353a13f54227dafe20941fcddd131ac1ec78ac",
+      "git_blob_sha1": "85586945cf04ea2eb8d482002550183e7c003407"
+    },
+    {
+      "path": "calibration/saarland_r2/calibration_points.csv",
+      "bytes": 389,
+      "sha256": "a5d5a612e809385a67c1c75929048783425074eb0e57b2a9e5c24187abc4bf59",
+      "git_blob_sha1": "634127c4f64193512acc880f40fac25bcf3966b6"
+    },
+    {
+      "path": "extended_methods/README.md",
+      "bytes": 981,
+      "sha256": "5b8e801aced8d58592a4999d45eb492d13ba37223513523c5ca2fe188ee7d6ae",
+      "git_blob_sha1": "a1c48995d9cf3fd8c093e50bf87106114100a463"
+    },
+    {
+      "path": "extended_methods/build.sh",
+      "bytes": 338,
+      "sha256": "0192151e823dc9f80a7e5f8265f957f3fd105403966ebcf9b7959d298f349e12",
+      "git_blob_sha1": "a029b7f4ef5811e378a9747899a626be42ba3fb8"
+    },
+    {
+      "path": "extended_methods/extended_methods.pdf",
+      "bytes": 96114,
+      "sha256": "4b6b43b9050ea6cd1eb9c7a27baf6546bd713034caf6e1e847e5c2d3b73abbc4",
+      "git_blob_sha1": "8233ad5f3b84d9186989501ebee05bfe3a8e2717"
+    },
+    {
+      "path": "extended_methods/extended_methods.tex",
+      "bytes": 30550,
+      "sha256": "2b57e7dc54acdd156eaef8d7f7ac57b3f42c60d782f6a5f95b95f9af7719e566",
+      "git_blob_sha1": "ff92d3a9d6e22f19586c74fb2f168bc377c92231"
+    },
+    {
+      "path": "extended_methods/extended_refs.tex",
+      "bytes": 7842,
+      "sha256": "5a7459c1213736c662779e606fbffd788143594a0429cccaa237f378088c661a",
+      "git_blob_sha1": "a880396c1458a1834f6606ab24d6186d09a4bdcc"
+    },
+    {
+      "path": "extended_methods/preamble.tex",
+      "bytes": 1844,
+      "sha256": "55f7ee2f033418b38f9ca25397d79d811004e407bd8488ac1c5064c1b0cdb50b",
+      "git_blob_sha1": "5c10c175a6b9c2100a606de1a1fc8a6df85e84e2"
+    },
+    {
+      "path": "paderborn/PUBLIC_LOG_REDACTIONS.json",
+      "bytes": 691,
+      "sha256": "e51cd2aada456da82f949b778ab2b5788c4dc64172c1b379679af5ed01fb5652",
+      "git_blob_sha1": "e9240f98b0e03703cc6702be0a31c6634cbc5a9d"
+    },
+    {
+      "path": "paderborn/committee_ep11/PADERBORN_METHOD_SECOND_REVIEW.md",
+      "bytes": 18122,
+      "sha256": "42dcc50be5912da97b60e2a7095f113fc24af572fef07e648a3abce01aac28cb",
+      "git_blob_sha1": "5efec4c20a9a6d602f12592ad99867cdd8b1c759"
+    },
+    {
+      "path": "paderborn/committee_ep11/PADERBORN_METHOD_SYNTHETIC_QA.json",
+      "bytes": 1675,
+      "sha256": "6db6a73ebe55f0bf08b2aee19c193ad7c60e7613398f834507cbdc40d7ae6641",
+      "git_blob_sha1": "e87287656e655eda41a45c192a8080f4bc3c8e22"
+    },
+    {
+      "path": "paderborn/committee_ep11/PADERBORN_NATIVE_TIMING_SECOND_CHECK.json",
+      "bytes": 849,
+      "sha256": "1b8e26f99a945d3b41de82bb0461e45f26cce98e0fed1b382aaf7fd311e9e1e6",
+      "git_blob_sha1": "02fc388ea4242a279586a0e2a07ad950972b5da8"
+    },
+    {
+      "path": "paderborn/committee_ep11/PADERBORN_R1_RESULT_REVIEW.md",
+      "bytes": 5750,
+      "sha256": "72b3d5cc38776b764b72e66da7c41bc6c7f2269da03d8b611180faa07b88927d",
+      "git_blob_sha1": "824bf88ec715f9aa0b5265ee90fec9882cb14c95"
+    },
+    {
+      "path": "paderborn/committee_ep11/PADERBORN_R1_SECOND_REVIEW_QA.json",
+      "bytes": 2769,
+      "sha256": "0ec9f08e2045b9dfc11b62eaede99728a8bf5c44df46630a9ca37cb2cb7c1e09",
+      "git_blob_sha1": "d9b9e1fba088df0a0059b88856c63fcd58147350"
+    },
+    {
+      "path": "paderborn/committee_ep11/check_paderborn_methods.py",
+      "bytes": 4501,
+      "sha256": "7baccbc547a6d5aa29c5d7b0fdd1494430b763322f0f69dff652b123d8fb14df",
+      "git_blob_sha1": "16839c4a5dc05d6f0eef415249206324c1eb4739"
+    },
+    {
+      "path": "paderborn/committee_ep11/verify_paderborn_r1.py",
+      "bytes": 8654,
+      "sha256": "14637b39574a5b8ae24cd2af0de1fa80e6357eb6a6317c9f187797cfbe174664",
+      "git_blob_sha1": "ae2df03b632fd12fb3f47a0c6cfba541f5d46a7d"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/AMENDMENT_R1.json",
+      "bytes": 3349,
+      "sha256": "00e8e86e6ea40ae68ab333cf8448c8afd1314b292efaac2560b97eafa86a5f2d",
+      "git_blob_sha1": "81be313ef2eecf6cebe8a67ef6990653df27fa1f"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/ANALYSIS_LOCK.json",
+      "bytes": 7586,
+      "sha256": "34a62766b01778bd2c95858d3867930d684892fa85eaebec48235ca8adadb33c",
+      "git_blob_sha1": "13517b1c1891f98964c60fe8851fc0d10256c193"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/COMPACT_PACKAGE_MANIFEST.json",
+      "bytes": 5189,
+      "sha256": "1554924b08da039c90f94d062f61d68194f9f9f711680abefab031ccd1b66e21",
+      "git_blob_sha1": "09c732b0a218732c84779f58e34c9fae5233d615"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/K002_18_SOURCE_DISCREPANCY.json",
+      "bytes": 1356,
+      "sha256": "f99335c701a7354ba9a889ef5e743307ae9bb7619f1a0accdec981863e52e56b",
+      "git_blob_sha1": "874198eaf92ea71517161339ec8c2407e1d084af"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/PRE_DECISION_R1_MANIFEST.json",
+      "bytes": 341,
+      "sha256": "75b2ef9daf2754ded968c58ac6cb0da9557d26e0b2fbd6249d7b805f018bfd2c",
+      "git_blob_sha1": "7987080250893d3855da4a352c82dbbd70c65ed1"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/PRE_RAW_CODE_MANIFEST.json",
+      "bytes": 500,
+      "sha256": "eb9a67e491a8a950d5c03a33290659c70074a101b1e0e050af0a62cb0b1d0527",
+      "git_blob_sha1": "85d055ee4555af522992d7476eaa1bd549fb2191"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/PROTOCOL_AND_REPRODUCTION.md",
+      "bytes": 7256,
+      "sha256": "45acb03af1474bd24e3382fd3dd0cc4a29ba5510ba706c5b46c08b3544536d5d",
+      "git_blob_sha1": "c3c49aa7b2103ae03908735b000f7c443a62fd38"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/ANALYSIS_LOCK.json",
+      "bytes": 7586,
+      "sha256": "34a62766b01778bd2c95858d3867930d684892fa85eaebec48235ca8adadb33c",
+      "git_blob_sha1": "13517b1c1891f98964c60fe8851fc0d10256c193"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/HOLD_SUMMARY.json",
+      "bytes": 940,
+      "sha256": "68eb9544f1d7f0aaa8312ae533006a20561cb096e22d1fa583f7183aa66a344d",
+      "git_blob_sha1": "79a0e394f8984dd894d4d059c8675c794dc38979"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/PRE_RAW_CODE_MANIFEST.json",
+      "bytes": 500,
+      "sha256": "eb9a67e491a8a950d5c03a33290659c70074a101b1e0e050af0a62cb0b1d0527",
+      "git_blob_sha1": "85d055ee4555af522992d7476eaa1bd549fb2191"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/SHA256.json",
+      "bytes": 663,
+      "sha256": "f973ac3f5a3d40d523de50cd4b4d9483f7c11e581c813e646917be2a919c47b9",
+      "git_blob_sha1": "c85a66b5610c15e4c8bbe2f9b057135b525ad1fb"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/analysis.log",
+      "bytes": 3720,
+      "sha256": "1aac3e870ab4f3b3c69fd822c8e1ccbe1b6ad13885ad635a7f2751b6ff55e15e",
+      "git_blob_sha1": "0aa80c7ca3db95e48b8801a15f6d7282cca36509"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/analyze_paderborn.py",
+      "bytes": 10636,
+      "sha256": "0ace5db7994a8569bd7d9f74181773dd010e53cb4b880498e47899da8617cd1f",
+      "git_blob_sha1": "2be18d2960bd30af95b54809c9bd3b908efbea45"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/results/FEATURES.csv",
+      "bytes": 226347,
+      "sha256": "8390191355fc9c46a3797f25d4521cc022822892f5d9b29ea7ea34c908a6d12e",
+      "git_blob_sha1": "fb66054fe3f664ed36ad65bd6f9595d52b8cb4a0"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R0_HOLD/results/FEATURE_ADMISSION.csv",
+      "bytes": 12833,
+      "sha256": "1fd7a5631a0aa450f2f9df25f1f25a14ce0c6c28da23f3fd5ee4ccce1a7c2b54",
+      "git_blob_sha1": "6ae3ea3a94d5d2d3fc010b30dce6c6aa9d6c4782"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/R1_PARSER_CHANGE.diff",
+      "bytes": 6831,
+      "sha256": "49c8bb34529d1643e7bdff8b849e31c58a2083aa47eaa60a5190dff41be1be2d",
+      "git_blob_sha1": "d94b6a6a5848861feb64a77008389eb7c81547d7"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/RAW_ACQUISITION_MANIFEST.json",
+      "bytes": 83300,
+      "sha256": "829b34261621b781390449f933f99eed56f48353591de04558b742f1153ce8d5",
+      "git_blob_sha1": "321a6682deddf900bcf6d3c40301489008116993"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/RIGHTS_AND_ATTRIBUTION.md",
+      "bytes": 2069,
+      "sha256": "285a246c48dd155f0d07966686c7280a9d6d508246a0bdd594fe806bfcf8fa3b",
+      "git_blob_sha1": "5e2d1459789637a2c437370a718294de8d101703"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/RUNTIME.json",
+      "bytes": 217,
+      "sha256": "8bcc9c02c9112c7a669035b9781b49d12e287282c5192c7732034e3f518b03e8",
+      "git_blob_sha1": "1ac4290f5ed8a3cb6ba644decfc9592dcd34ebf7"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/SOURCE_REGISTER.md",
+      "bytes": 6177,
+      "sha256": "5700768e514acfd36da045ee94ab4e3b2da4b514c9c16407ad56913ea9b17c3c",
+      "git_blob_sha1": "b653416b3aa797c58136a8037693ecf799f1a3a6"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/SOURCE_UNITS_NOTE.json",
+      "bytes": 762,
+      "sha256": "c4e08bebc91d22ef24a431a6a531574a5df5b9699858c44be9233bd9066e67c2",
+      "git_blob_sha1": "b4256c99dc15936ce190687e89b5d126e185b3f5"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/acquire_paderborn.py",
+      "bytes": 6373,
+      "sha256": "a892b6dbaca6962b574d02f7f326b1b0c84ca139d5d3c296ccc97f149abdaeac",
+      "git_blob_sha1": "c245770a8e186847a577655a54b70fceac5f4bec"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/acquisition.log",
+      "bytes": 3982,
+      "sha256": "fe83fc2c65e5e2b9b7237f8532c90f103332e4aa2f256b0dad21e2cde23884fe",
+      "git_blob_sha1": "a2928a597ef6365b2f779e3e442a432056d5b69f"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/analysis.log",
+      "bytes": 3720,
+      "sha256": "1aac3e870ab4f3b3c69fd822c8e1ccbe1b6ad13885ad635a7f2751b6ff55e15e",
+      "git_blob_sha1": "0aa80c7ca3db95e48b8801a15f6d7282cca36509"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/analysis_R1.log",
+      "bytes": 6844,
+      "sha256": "1b9e1f8a36abafc23a757d3324b2bc0e00c3a44acaf531c5f75795c5b9e5fcb8",
+      "git_blob_sha1": "60185f9da699e48e7d4b7f19c8b10bf199cfe31e"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/analyze_paderborn.py",
+      "bytes": 10636,
+      "sha256": "0ace5db7994a8569bd7d9f74181773dd010e53cb4b880498e47899da8617cd1f",
+      "git_blob_sha1": "2be18d2960bd30af95b54809c9bd3b908efbea45"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/analyze_paderborn_r1.py",
+      "bytes": 11435,
+      "sha256": "af3772cc37cedba395e648d83a8477320741a394339cbfee4c337efb59039a1f",
+      "git_blob_sha1": "581bdd9d17253d960d5276f92108dfb936b101a0"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/audit_source_schema.py",
+      "bytes": 2406,
+      "sha256": "8a840428d408bbc096f91014073d5a74d0d74cc72daa777c73a5149dcc32d66b",
+      "git_blob_sha1": "c4f6a2480b46a25669a75f95ca26a76209ed6993"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/replay_compact.py",
+      "bytes": 4354,
+      "sha256": "97f35fdd2b056d01c2fcb9f195262a44c02681a5f692a0ca6d5f49a7cd9b66ac",
+      "git_blob_sha1": "d75fee66fd7021e2949b5c68d4cf7bd885c176be"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results/FEATURES.csv",
+      "bytes": 226347,
+      "sha256": "8390191355fc9c46a3797f25d4521cc022822892f5d9b29ea7ea34c908a6d12e",
+      "git_blob_sha1": "fb66054fe3f664ed36ad65bd6f9595d52b8cb4a0"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results/FEATURE_ADMISSION.csv",
+      "bytes": 12833,
+      "sha256": "1fd7a5631a0aa450f2f9df25f1f25a14ce0c6c28da23f3fd5ee4ccce1a7c2b54",
+      "git_blob_sha1": "6ae3ea3a94d5d2d3fc010b30dce6c6aa9d6c4782"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results/SOURCE_SCHEMA.csv",
+      "bytes": 16216,
+      "sha256": "932e6dac126e5a0ed0745e3477eb20580f133a85497803ed691e82c9d3231b68",
+      "git_blob_sha1": "6aceb6cc2107441360e4b0af28b70e7e944ea0b0"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results/SOURCE_SCHEMA_AUDIT.json",
+      "bytes": 2697,
+      "sha256": "5ca9d6df5744df4d1b5c7848955521bb6c1aa398924d969d30430b67b65cba86",
+      "git_blob_sha1": "1ffdcd5a3312185b69327a7b7d8964ec72797a97"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/COMPACT_REPLAY_AUDIT.json",
+      "bytes": 786,
+      "sha256": "5f45b1303254c729f520246f2acc0d3429ad30b93a245da98f2f3845257a1fd8",
+      "git_blob_sha1": "2fc68e4beae03701976595b1ac8aa7eba3af2265"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/EXACT_DISTANCE_LEDGER.csv",
+      "bytes": 116299,
+      "sha256": "379b3841c38daf5a942550e90f532c492117a023a4d594a0c6584b41d5c6137c",
+      "git_blob_sha1": "d7c7c0529fbd15b80cfe255225d80664fd94c12d"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/EXACT_RETENTION_AUDIT.json",
+      "bytes": 2802,
+      "sha256": "28387d66e13e8b2b9d26a2bcbcba9d31be46dc86a3f7d60d82efc3debf335e94",
+      "git_blob_sha1": "18b215b1145155215a1e874c085180c79b206dd8"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/FEATURES.csv",
+      "bytes": 228645,
+      "sha256": "977bb24fa6767ebad3fc5f11fa10a1bada7e84e5d52c653d046498e29adb308d",
+      "git_blob_sha1": "3655ecba844019c1b2f293c25c332485a8e4f2be"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/FEATURE_ADMISSION.csv",
+      "bytes": 12678,
+      "sha256": "f4c7388a18f1004777b577ed05c9b8cd848d5b9d39b616e2c9a554ecedab8368",
+      "git_blob_sha1": "248d2a0215e1d6b930dfa80b8127aad2d96a37dd"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/FEATURE_QA_SUMMARY.json",
+      "bytes": 731,
+      "sha256": "daaaa0578e6ec2afcb8659fc1c8301ae629fe230bc93bf1a824b3415e41f6218",
+      "git_blob_sha1": "91940e2e3630dfc39cd9e6420e1eed3fe11a2ff6"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/FROZEN_DECISIONS.csv",
+      "bytes": 8981,
+      "sha256": "cf86eb9a9770a8a782e4d698a689e34d1e4ceb4811d49b5b3d188f5d435cb4a1",
+      "git_blob_sha1": "731d0f964f4b1e16f1d1342cfc8bb1d722233cf5"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/FROZEN_MODEL.json",
+      "bytes": 2402,
+      "sha256": "9a282dd02ca020002e0a93d46a764445198c9eb0f81d374533d5ad12b9c69859",
+      "git_blob_sha1": "eafa743112dc88c84c76ea92426142818388ac9a"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/FROZEN_SCORE_RANGES.json",
+      "bytes": 1865,
+      "sha256": "1c35babd9f649abe92f78fd67c860d6dceef8a29243d29d0df37ef917ded2987",
+      "git_blob_sha1": "97f74cb6ffd8893c060cedd62f4315dd1cb94aab"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/FROZEN_SUMMARY.csv",
+      "bytes": 162,
+      "sha256": "a8bef781d1524d176b06c173bac2d51cf71984505ef7f8d62f75df0d32495777",
+      "git_blob_sha1": "43d4702c2d8a8fd78b4de2bdb1d73502862b1763"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/results_R1/SUMMARY.json",
+      "bytes": 3889,
+      "sha256": "90f63646705c80accf879465f285d721fab0dc2cdc0b15547f9dd55c577a71a6",
+      "git_blob_sha1": "06ccb039cc3968d424d39646a9ca78307cc5757e"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/source_metadata/K001_ACQUISITION.json",
+      "bytes": 45919,
+      "sha256": "96d91526fa23fa4432abcef03ebcbe53f9c1ead7a005f5974ef64aed5221fa52",
+      "git_blob_sha1": "e8cf8b62179d218a2213792811dc7e06dcb2c5b8"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/source_metadata/K002_ACQUISITION.json",
+      "bytes": 45903,
+      "sha256": "82bc8378a54f685dd60f36f328d3d902e8cd1768fdb881b21e8ae203efdf718b",
+      "git_blob_sha1": "b7546db0439fcad6a0f5bebf95976166e7926c03"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/source_metadata/K003_ACQUISITION.json",
+      "bytes": 45901,
+      "sha256": "38f666b5ca0767f910417762044fbd38cba9f9d9656753e73b12b12b6f7f4b59",
+      "git_blob_sha1": "578525c8aebbab50152f015d982e6d1b91b8e76e"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/source_metadata/KA04_ACQUISITION.json",
+      "bytes": 45923,
+      "sha256": "fda104a3c623190ce71d42cde442d28c4b2c3f1171f08ebad87ae03c7565ec5b",
+      "git_blob_sha1": "6f4ec7c133c0af03ada10752f33e40ab95aee323"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/source_metadata/KI04_ACQUISITION.json",
+      "bytes": 45907,
+      "sha256": "2ec3654c51b207fa346d80df70a769b93c77c3625f07836cd251d9cc90db17f4",
+      "git_blob_sha1": "341b8179627b6e915400ae1d6a0b18e61418a634"
+    },
+    {
+      "path": "paderborn/evidence_ep11/validation/source_schema.log",
+      "bytes": 2697,
+      "sha256": "5ca9d6df5744df4d1b5c7848955521bb6c1aa398924d969d30430b67b65cba86",
+      "git_blob_sha1": "1ffdcd5a3312185b69327a7b7d8964ec72797a97"
+    },
+    {
+      "path": "paderborn/review_ep11/PADERBORN_PARENT_QA.json",
+      "bytes": 1549,
+      "sha256": "b040a6dedf0924629575184330238d1e0cdb2e1f7abb281aa991d120d2c1cd35",
+      "git_blob_sha1": "06ff45ac5df129ff0d8427e69f8ee37d8f50ddb4"
+    },
+    {
+      "path": "paderborn/review_ep11/PADERBORN_TIME_AXIS_SECOND_READING.json",
+      "bytes": 3032,
+      "sha256": "54996237f7410c19af59696988cd3df1142537b752fc08a5eb6a668fefc256a0",
+      "git_blob_sha1": "f8c951f980e0b7c79e7874a783538cec8b96599c"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "record": "N15_M07_F10_K002_18.mat",
+  "source_sha256": "0b47f96459000ac3a8c66b3ea9de59d11ff65669854bd9f20995c82aafb7009f",
+  "review_scope": "Native timing metadata only for calibration record; no signal amplitudes, features, scores, thresholds or held files inspected",
+  "lengths": [
+    278265,
+    278265,
+    278265
+  ],
+  "XIndex": [
+    2,
+    2,
+    2
+  ],
+  "raster": "HostService",
+  "native_time_span": 3.9999974336688955,
+  "nominal_rate_duration": 4.347890625,
+  "min_step": 4.277218507375835e-06,
+  "median_step": 1.5397986627974092e-05,
+  "max_step": 1.6681152180009207e-05,
+  "strictly_increasing": true,
+  "finite": true,
+  "native_X_unit_field_empty": true,
+  "coordinate_span_unit_interpretation": "Native X.Unit is empty; span is numerically consistent with source nominal four-second records, not a calibrated duration."
+}

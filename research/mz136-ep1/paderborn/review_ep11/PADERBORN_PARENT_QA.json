@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "analysis_version": "R1_AMENDED",
+  "scope": "Raw byte hashes plus independent exact arithmetic from saved coefficient integers; no raw AR refit and no third general ceiling implementation",
+  "raw_files_rehashed": 100,
+  "raw_bytes": 873227096,
+  "feature_records_admitted": 100,
+  "coefficient_channel_rows": 300,
+  "source_roles_disjoint": true,
+  "scale_exact": [
+    803665450,
+    625611984,
+    796615603
+  ],
+  "threshold_exact": "50083547735/312805992",
+  "decisions_recomputed": 60,
+  "counts": {
+    "K003": {
+      "records": 20,
+      "retained": 20,
+      "rejected": 0
+    },
+    "KA04": {
+      "records": 20,
+      "retained": 0,
+      "rejected": 20
+    },
+    "KI04": {
+      "records": 20,
+      "retained": 0,
+      "rejected": 20
+    }
+  },
+  "exact_score_ranges": {
+    "K003": {
+      "min": "3427832006/796615603",
+      "max": "5222976691/796615603"
+    },
+    "KA04": {
+      "min": "140383990329/41927137",
+      "max": "3031700545152/796615603"
+    },
+    "KI04": {
+      "min": "127972689989/796615603",
+      "max": "13790447981/41927137"
+    }
+  },
+  "oracle_witness": [
+    909534987,
+    579394021,
+    8411111110
+  ],
+  "all_800_forbidden_vectors_directly_excluded": true,
+  "ceiling_proved_by_full_retention_witness_and_20_target_upper_bound": true,
+  "unique_full_retention_identity_set": true,
+  "R0_HOLD_and_pre_outcome_R1_amendment_preserved": true,
+  "physical_independent_units": "3 held bearings on 1 new rig; 60 clustered recordings",
+  "physical_uncertainty_certificate": false
+}

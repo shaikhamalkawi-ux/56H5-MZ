@@ -1,0 +1,9 @@
+{
+  "recorded_at_utc": "2026-12-08T04:14:28.019537+00:00",
+  "state": "No source MAT signal has yet been acquired or inspected; acquisition running. Scientific analysis lock remains immutable.",
+  "sha256": {
+    "ANALYSIS_LOCK.json": "34a62766b01778bd2c95858d3867930d684892fa85eaebec48235ca8adadb33c",
+    "acquire_paderborn.py": "a892b6dbaca6962b574d02f7f326b1b0c84ca139d5d3c296ccc97f149abdaeac",
+    "analyze_paderborn.py": "0ace5db7994a8569bd7d9f74181773dd010e53cb4b880498e47899da8617cd1f"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "threshold_exact": "50083547735/312805992",
+  "threshold": 160.11057657424925,
+  "per_bearing": [
+    {
+      "bearing": "K003",
+      "score_min_exact": "3427832006/796615603",
+      "score_max_exact": "5222976691/796615603",
+      "score_min": 4.302993806662861,
+      "score_max": 6.556457934454994,
+      "minimum_record": "N15_M07_F10_K003_10.mat",
+      "maximum_record": "N15_M07_F10_K003_11.mat",
+      "minimum_minus_threshold_exact": "-38825089188250129253/249186133939093176",
+      "minimum_minus_threshold": -155.80758276758638,
+      "minimum_relative_to_threshold_excess": -0.9731248622125385
+    },
+    {
+      "bearing": "KA04",
+      "score_min_exact": "140383990329/41927137",
+      "score_max_exact": "3031700545152/796615603",
+      "score_min": 3348.2846760798384,
+      "score_max": 3805.725790123646,
+      "minimum_record": "N15_M07_F10_KA04_6.mat",
+      "maximum_record": "N15_M07_F10_KA04_4.mat",
+      "minimum_minus_threshold_exact": "41813093588449866673/13115059681004904",
+      "minimum_minus_threshold": 3188.174099505589,
+      "minimum_relative_to_threshold_excess": 19.912326641501497
+    },
+    {
+      "bearing": "KI04",
+      "score_min_exact": "127972689989/796615603",
+      "score_max_exact": "13790447981/41927137",
+      "score_min": 160.6454725554754,
+      "score_max": 328.91461157960777,
+      "minimum_record": "N15_M07_F10_KI04_17.mat",
+      "maximum_record": "N15_M07_F10_KI04_10.mat",
+      "minimum_minus_threshold_exact": "133288661621304883/249186133939093176",
+      "minimum_minus_threshold": 0.5348959812261612,
+      "minimum_relative_to_threshold_excess": 0.003340791049978575
+    }
+  ],
+  "interpretation": "Descriptive gaps in the fixed normalized coefficient-distance score. These are not sensor tolerances, input perturbation radii, uncertainty calibration or future false-alarm guarantees."
+}

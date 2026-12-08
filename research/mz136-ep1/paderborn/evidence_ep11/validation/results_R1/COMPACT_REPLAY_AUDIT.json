@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "level": "Derived coefficient replay; no raw-source AR extraction",
+  "analysis_version": "R1_AMENDED",
+  "analysis_lock_sha256": "34a62766b01778bd2c95858d3867930d684892fa85eaebec48235ca8adadb33c",
+  "amendment_sha256": "00e8e86e6ea40ae68ab333cf8448c8afd1314b292efaac2560b97eafa86a5f2d",
+  "coefficient_rows": 300,
+  "held_decisions_replayed": 60,
+  "distance_rows_recomputed": 1200,
+  "frozen_counts": {
+    "K003": {
+      "retained": 20,
+      "rejected": 0
+    },
+    "KA04": {
+      "retained": 0,
+      "rejected": 20
+    },
+    "KI04": {
+      "retained": 0,
+      "rejected": 20
+    }
+  },
+  "retention_ceiling": 20,
+  "optimum_identity_sets": 1,
+  "two_supplied_oracle_algorithms_reexecuted": true,
+  "third_independent_implementation_claimed": false
+}

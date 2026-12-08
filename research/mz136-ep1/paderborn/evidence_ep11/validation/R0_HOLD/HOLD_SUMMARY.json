@@ -1,0 +1,15 @@
+{
+  "status": "HOLD",
+  "primary_executed_version": "R0",
+  "recorded_at_utc": "2026-12-08T04:21:53.096658+00:00",
+  "analysis_lock_sha256": "34a62766b01778bd2c95858d3867930d684892fa85eaebec48235ca8adadb33c",
+  "raw_source_admission": "100/100 verified RAR CRC32 and length; original MAT SHA256 recorded",
+  "feature_admission": "99/100; K002_18 rejected before AR fit by the source-duration assertion",
+  "failure": "The parser inferred record duration as N/64000 and required 3.9<=duration<=4.1. K002_18 has278265 points, giving4.347890625, whereas its stored common X axis spans approximately4s.",
+  "computed_operating_threshold": false,
+  "computed_held_scores_or_decisions": false,
+  "computed_retention_ceiling": false,
+  "no_record_exclusion_crop_substitution_or_feature_change": true,
+  "original_code_and_results_retained": true,
+  "next_step": "Await source-duration amendment decision; no scientific outcome has been opened."
+}

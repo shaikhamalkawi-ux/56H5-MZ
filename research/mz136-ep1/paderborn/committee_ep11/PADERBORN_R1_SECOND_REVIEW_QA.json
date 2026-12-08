@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "review_phase": "Post-result exact arithmetic review, separate from pre-result method review",
+  "analysis_version": "R1_AMENDED",
+  "analysis_lock_sha256": "34a62766b01778bd2c95858d3867930d684892fa85eaebec48235ca8adadb33c",
+  "amendment_sha256": "00e8e86e6ea40ae68ab333cf8448c8afd1314b292efaac2560b97eafa86a5f2d",
+  "production_r1_sha256": "af3772cc37cedba395e648d83a8477320741a394339cbfee4c337efb59039a1f",
+  "unchanged_math_function_asts_R0_R1": [
+    "d2",
+    "dist",
+    "inside",
+    "score",
+    "sweep",
+    "maximal_corners"
+  ],
+  "independent_score_and_distance_code": true,
+  "production_search_algorithms_called": false,
+  "verified_coefficient_rows": 300,
+  "recomputed_held_scores_and_decisions": 60,
+  "recomputed_distance_vectors": 1200,
+  "full_fixed_forbidden_vectors_checked": 800,
+  "frozen_scale": [
+    803665450,
+    625611984,
+    796615603
+  ],
+  "frozen_threshold": "50083547735/312805992",
+  "threshold_attaining_calibration_records": [
+    "N15_M07_F10_K002_9.mat"
+  ],
+  "held_counts": {
+    "K003": {
+      "RETAIN_HEALTHY": 20
+    },
+    "KA04": {
+      "REJECT": 20
+    },
+    "KI04": {
+      "REJECT": 20
+    }
+  },
+  "held_score_ranges_exact": {
+    "K003": {
+      "minimum": "3427832006/796615603",
+      "maximum": "5222976691/796615603"
+    },
+    "KA04": {
+      "minimum": "140383990329/41927137",
+      "maximum": "3031700545152/796615603"
+    },
+    "KI04": {
+      "minimum": "127972689989/796615603",
+      "maximum": "13790447981/41927137"
+    }
+  },
+  "oracle_ceiling": 20,
+  "oracle_proof": "Verified radius retains all 20 targets and strictly excludes all 800 wrong vectors; the target-count upper bound is 20.",
+  "oracle_radius": [
+    909534987,
+    579394021,
+    8411111110
+  ],
+  "optimal_identity_mask": 1048575,
+  "unique_optimum_identity_interpretation": "Only one subset can contain all 20 represented targets; uniqueness is automatic at full retention and is not a separate demonstration of a nontrivial identity ambiguity.",
+  "not_verified_here": [
+    "Raw-signal AR extraction",
+    "Physical calibration uncertainty",
+    "Population accuracy",
+    "Prospective field performance"
+  ],
+  "input_hashes": {
+    "FEATURES.csv": "977bb24fa6767ebad3fc5f11fa10a1bada7e84e5d52c653d046498e29adb308d",
+    "FROZEN_MODEL.json": "9a282dd02ca020002e0a93d46a764445198c9eb0f81d374533d5ad12b9c69859",
+    "FROZEN_DECISIONS.csv": "cf86eb9a9770a8a782e4d698a689e34d1e4ceb4811d49b5b3d188f5d435cb4a1",
+    "EXACT_DISTANCE_LEDGER.csv": "379b3841c38daf5a942550e90f532c492117a023a4d594a0c6584b41d5c6137c",
+    "EXACT_RETENTION_AUDIT.json": "28387d66e13e8b2b9d26a2bcbcba9d31be46dc86a3f7d60d82efc3debf335e94",
+    "SUMMARY.json": "90f63646705c80accf879465f285d721fab0dc2cdc0b15547f9dd55c577a71a6"
+  }
+}

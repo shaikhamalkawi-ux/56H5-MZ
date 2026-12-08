@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "scope": "Exact rational constructed regression only. The continuum statement rests on the analytic proof. No physical or historical data were reanalyzed.",
+  "exhaustive_one_dimensional_cases": 2280,
+  "named_boundary_cases": {
+    "quantifier_gap": {
+      "gamma": "2",
+      "uniform_radius_exists": false,
+      "adaptive_radius_exists": true
+    },
+    "strict_boundary": {
+      "gamma": "2",
+      "uniform_radius_exists": false,
+      "adaptive_radius_exists": true
+    },
+    "strict_inside": {
+      "gamma": "2",
+      "uniform_radius_exists": true,
+      "adaptive_radius_exists": true
+    },
+    "collapsed_interval": {
+      "gamma": "2",
+      "uniform_radius_exists": true,
+      "adaptive_radius_exists": true
+    },
+    "zero_true_positive_wrong": {
+      "gamma": "infinity",
+      "uniform_radius_exists": true,
+      "adaptive_radius_exists": true
+    },
+    "zero_forbidden": {
+      "gamma": "0",
+      "uniform_radius_exists": false,
+      "adaptive_radius_exists": false
+    },
+    "empty_forbidden": {
+      "gamma": "infinity",
+      "uniform_radius_exists": true,
+      "adaptive_radius_exists": true
+    },
+    "no_represented_targets": {
+      "gamma": "infinity",
+      "uniform_radius_exists": true,
+      "adaptive_radius_exists": true
+    },
+    "empty_all": {
+      "gamma": "infinity",
+      "uniform_radius_exists": true,
+      "adaptive_radius_exists": true
+    },
+    "coherent_options_boundary": {
+      "gamma": "3",
+      "uniform_radius_exists": false,
+      "adaptive_radius_exists": true
+    },
+    "coherent_options_inside": {
+      "gamma": "3",
+      "uniform_radius_exists": true,
+      "adaptive_radius_exists": true
+    },
+    "channelwise_relaxation_failure": {
+      "gamma": "1",
+      "uniform_radius_exists": false,
+      "adaptive_radius_exists": false
+    }
+  },
+  "assumptions": [
+    "Finite nonnegative ledger",
+    "Every represented target has a nonempty desired bag; explicit exclusion-only targets contribute no desired bag",
+    "The same positive finite squared-distance gain multiplies every true and forbidden entry",
+    "One fixed radius must satisfy the complete declared contract for all gains",
+    "Weak true acceptance and strict wrong exclusion; equality does not pass"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "records_checked": 100,
+  "native_time_unit_empty_count": 100,
+  "selected_signal_units_all_empty_count": 100,
+  "source_reported_nominal_duration_seconds": 4,
+  "source_reported_nominal_acquisition_hz": 64000,
+  "native_coordinates_are_not_certified_seconds": true,
+  "N_over_native_span_is_not_an_actual_clock_rate_measurement": true,
+  "clarification": "Native-coordinate spans near4 are consistent with the published nominal four-second record description. X.Unit and selected Y.Unit fields are empty in every selected MAT. The unchanged R1 admission check is a source-coordinate consistency check, not a physical clock or unit calibration. AR5 uses original sample index, not calibrated physical-time lags.",
+  "changes_to_locked_code_or_data": false
+}

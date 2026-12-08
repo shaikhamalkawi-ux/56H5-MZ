@@ -1,0 +1,7 @@
+axis,frequency_hz,sensitivity_mV_per_g,reason
+X,20,1072.01,Printed frequency-band boundary; uncertainty assignment not inferred
+Y,20,1064.27,Printed frequency-band boundary; uncertainty assignment not inferred
+Z,20,1020.89,Printed frequency-band boundary; uncertainty assignment not inferred
+X,100,1055.72,Printed frequency-band boundary; uncertainty assignment not inferred
+Y,100,1029.87,Printed frequency-band boundary; uncertainty assignment not inferred
+Z,100,1014.92,Printed frequency-band boundary; uncertainty assignment not inferred

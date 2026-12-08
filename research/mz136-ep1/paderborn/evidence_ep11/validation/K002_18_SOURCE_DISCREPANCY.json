@@ -1,0 +1,32 @@
+{
+  "record": "N15_M07_F10_K002_18.mat",
+  "record_role": "K002 calibration; not held evaluation",
+  "original_mat_sha256": "0b47f96459000ac3a8c66b3ea9de59d11ff65669854bd9f20995c82aafb7009f",
+  "source_crc32": "c4cd2b24",
+  "source_crc_and_uncompressed_length_verified": true,
+  "channel_lengths": {
+    "phase_current_1": 278265,
+    "phase_current_2": 278265,
+    "vibration_1": 278265
+  },
+  "channel_XIndex": {
+    "phase_current_1": 2,
+    "phase_current_2": 2,
+    "vibration_1": 2
+  },
+  "native_X_raster": "HostService",
+  "time_axis_finite": true,
+  "time_axis_strictly_increasing": true,
+  "X_first": 0.0,
+  "X_last": 3.9999974336688955,
+  "X_duration": 3.9999974336688955,
+  "X_step_min": 4.277218507375835e-06,
+  "X_step_median": 1.5397986627974092e-05,
+  "X_step_max": 1.6681152180009207e-05,
+  "nominal_source_sampling_hz": 64000,
+  "export_points_per_time_span": 69566.04463237604,
+  "R0_duration_estimate_N_over_nominal_fs": 4.347890625,
+  "raw_or_model_changes_performed": false,
+  "all_frozen_scores_threshold_and_retention_endpoints_computed": false,
+  "interpretation": "The source nominal sampling rate cannot be used to infer exported array duration from length alone. All three chosen channels share the original time axis. No claim is made that this HostService axis establishes a uniformly sampled or calibrated physical clock."
+}
