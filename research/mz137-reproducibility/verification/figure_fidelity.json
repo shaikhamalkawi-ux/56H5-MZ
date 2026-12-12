@@ -1,0 +1,23 @@
+{
+  "figures": {
+    "coherent_geometry": {
+      "data_artist_snapshot_sha256": "96a9192ce6bac8f513fd0c5b153588aa87218240de58d73e4b31ae18337b290d",
+      "style_only_artist_data_exact": true,
+      "axes_count": 2,
+      "new_pdf_sha256": "442ddad6d95004f8f176b2ca732b7d15b7fabdf20af3ee0bba16de482d2f5b42"
+    },
+    "upc_conflict": {
+      "data_artist_snapshot_sha256": "28c952c4731d36fd73de34536ae00011522464971146e7c802f556300bb6b9d0",
+      "style_only_artist_data_exact": true,
+      "axes_count": 3,
+      "new_pdf_sha256": "6edbda83a64835ed71806972b86644ebdf45269b4c60cf6a82e93df119d4f3bb"
+    },
+    "paderborn_transfer": {
+      "data_artist_snapshot_sha256": "dd5a9236f7928e22daed7508ee621d3f9f2f474c9feec44fd7218123ae580017",
+      "style_only_artist_data_exact": true,
+      "axes_count": 3,
+      "new_pdf_sha256": "0ee2264a41db890f789443b50b7f2099dc5185e2c1bda72721477c93a5db4de4"
+    }
+  },
+  "scope": "Three figure source/artist snapshots and PDF SHA-256 match the archived File 5 output; locally replayed from previously verified historical inputs, not fresh full-source acquisition."
+}

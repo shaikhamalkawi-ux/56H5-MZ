@@ -1,0 +1,20 @@
+{
+  "UPC_assignment_recheck": 1600,
+  "all_blocked": true,
+  "max_ratio": "118648728968511/119747212457750",
+  "attaining_assignments": [
+    [
+      9,
+      0
+    ],
+    [
+      30,
+      0
+    ]
+  ],
+  "deletion_singletons_feasible": 2,
+  "compact_blockers": 8,
+  "synthetic_full_optimum_section_checks": 300,
+  "synthetic_attempts": 917,
+  "scope": "Archived measured-distance witness and synthetic endpoint method; not new physical measurements."
+}

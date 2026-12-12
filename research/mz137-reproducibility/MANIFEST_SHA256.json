@@ -1,0 +1,176 @@
+{
+  "research/README.md": {
+    "bytes": 550,
+    "exact_archive_bytes": false,
+    "origin": "Add-only research navigation",
+    "sha256": "c413560afc6cfe178a44cdf22ae46f1bc5bd63fc52f101848ad8bb7f69b13efd"
+  },
+  "research/mz137-reproducibility/CERTIFICATE_ADAPTER_PROVENANCE.md": {
+    "bytes": 1832,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "ed7a3544f0bffcae31ecfaebd612ee70181cad55628dcf5ecfbcb0fa36adc9f6"
+  },
+  "research/mz137-reproducibility/CERTIFICATE_ADAPTER_QA.json": {
+    "bytes": 1291,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "bbbf7a09c3b2ecd7c57a644c18761046426bf732e26fb8a47f6edf91505aecb1"
+  },
+  "research/mz137-reproducibility/CERTIFICATE_COMMITMENTS.json": {
+    "bytes": 718,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "aa7d61f1144f1bc4ea19491dbdafe3d8f5dc5ce0473320bbd374b6682d9fda8f"
+  },
+  "research/mz137-reproducibility/LOCKED_RESULT_SUMMARY.json": {
+    "bytes": 6612,
+    "exact_archive_bytes": false,
+    "origin": "R4 exact retention audit and R5 envelope/consensus, selected summary fields",
+    "sha256": "4b93110023f29fe82c98674f057413745bac4b1d32513709652b3e379e24e770"
+  },
+  "research/mz137-reproducibility/MEMBER_REGISTRY.json": {
+    "bytes": 504634,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "03e7407ca177e37eff95b8fd33356e2c7b223b634605c92531f17fa83bce99c9"
+  },
+  "research/mz137-reproducibility/PARTIAL_REPLAY_RECEIPT.json": {
+    "bytes": 1561,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "3d4e753be9bcf7fb65ceb393799e0adcd6c4db5a316aa1d734a3e93e003b7d1f"
+  },
+  "research/mz137-reproducibility/QA.json": {
+    "bytes": 793,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "ddc0a61584aed909cce143638b81a643ec2d12ff5c7b32bbc9e8d9662857c12c"
+  },
+  "research/mz137-reproducibility/README.md": {
+    "bytes": 4225,
+    "exact_archive_bytes": false,
+    "origin": "Public release navigation and bounded research summary",
+    "sha256": "17977562c9e9c3c7bb8b2b0fdfbc62089aa8a3e30195736ea3e8b82bb8c184ef"
+  },
+  "research/mz137-reproducibility/RIGHTS_AND_ATTRIBUTION.md": {
+    "bytes": 2413,
+    "exact_archive_bytes": false,
+    "origin": "Attribution from current provider terms and historical releases",
+    "sha256": "f1209191964bc6f50882027bd4b422c77233bc3a0cbfdf54a9e7570ee2bd2394"
+  },
+  "research/mz137-reproducibility/figures/build_visuals.py": {
+    "bytes": 14471,
+    "exact_archive_bytes": false,
+    "origin": "File5 figure plotting code and EP4 draw block; portable local input/output path adaptation, no scientific change",
+    "sha256": "32fbb8b39465c39db9a19caad3e9b70bc55896cd12c06068dc237d23c239dd4b"
+  },
+  "research/mz137-reproducibility/practitioner/README.md": {
+    "bytes": 1037,
+    "exact_archive_bytes": false,
+    "origin": "Public scope note",
+    "sha256": "b53f530923417e3bc8f77d263522a197f2b0374fad8fcb2b67a8a916c922eb02"
+  },
+  "research/mz137-reproducibility/practitioner/blank_feature_template.csv": {
+    "bytes": 140,
+    "exact_archive_bytes": true,
+    "origin": "Practitioner R2 generic source; exact bytes",
+    "sha256": "481caa52a17bc8689f549af917e0818e17d5d4097369e214acb343c6ad114d53"
+  },
+  "research/mz137-reproducibility/practitioner/core.js": {
+    "bytes": 8383,
+    "exact_archive_bytes": true,
+    "origin": "Practitioner R2 generic source; exact bytes",
+    "sha256": "5228fbcde57d542ed36451ddc182586fb07293fc69f5b59b028ec140125086a1"
+  },
+  "research/mz137-reproducibility/practitioner/raw.js": {
+    "bytes": 6860,
+    "exact_archive_bytes": true,
+    "origin": "Practitioner R2 generic source; exact bytes",
+    "sha256": "9c182f77644cac4e852ec6b814d212251ae20b3442e10783e402f5eb7ecabb28"
+  },
+  "research/mz137-reproducibility/practitioner/sha256.js": {
+    "bytes": 2265,
+    "exact_archive_bytes": true,
+    "origin": "Practitioner R2 generic source; exact bytes",
+    "sha256": "afac2a9644f1535afab45f31189f9fee9210d42850f5b5f8227c10cc457d43f6"
+  },
+  "research/mz137-reproducibility/practitioner/test_constructed.js": {
+    "bytes": 1869,
+    "exact_archive_bytes": false,
+    "origin": "R2 test_core.js synthetic subset, excludes measured fixtures",
+    "sha256": "2f501b35e99fa4d6610ddb4495f9ba2ab0a9af468a8e81224255eefcaa46712f"
+  },
+  "research/mz137-reproducibility/practitioner/xlsx_intake.js": {
+    "bytes": 7720,
+    "exact_archive_bytes": true,
+    "origin": "Practitioner R2 generic source; exact bytes",
+    "sha256": "b7f120705d54343a565cecc1d5aa52d38e7094238f7924e733cbef40700e7695"
+  },
+  "research/mz137-reproducibility/proof_checks/audit_math.py": {
+    "bytes": 5263,
+    "exact_archive_bytes": true,
+    "origin": "EP9 exact synthetic audit",
+    "sha256": "422bf54c3719b813cdae846bb00e95d24fd6478f438a7249ed559b49aa702e06"
+  },
+  "research/mz137-reproducibility/proof_checks/audit_witness.py": {
+    "bytes": 3564,
+    "exact_archive_bytes": false,
+    "origin": "EP9 audit_witness.py; public pinned input path and hash check only",
+    "sha256": "accf68e95affc56914cd10ad719238e3c7d7eb9e370c8b8a7939e18fa96c056b"
+  },
+  "research/mz137-reproducibility/proof_checks/independent_audit.py": {
+    "bytes": 5809,
+    "exact_archive_bytes": false,
+    "origin": "EP9-R1 exact audit; replace private package manifest checks with public input hash checks",
+    "sha256": "1373e53a1c0e2a76907d5d0b4b2454c35af958345ced17a4c400ebe6d9734ff8"
+  },
+  "research/mz137-reproducibility/replay_certificates.py": {
+    "bytes": 17494,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "aee462e152ea12e3756186a59ffa26c9f54e344cd6b76fb85f6f128f540409d6"
+  },
+  "research/mz137-reproducibility/replay_mat.py": {
+    "bytes": 6857,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "dc8f2c8e6e549053e5f571d22d2eb09a756343cbaab721c87675f4779227c846"
+  },
+  "research/mz137-reproducibility/requirements.txt": {
+    "bytes": 27,
+    "exact_archive_bytes": true,
+    "origin": "Portable replay candidate; original bytes",
+    "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+  },
+  "research/mz137-reproducibility/verification/app.json": {
+    "bytes": 163,
+    "exact_archive_bytes": false,
+    "origin": "Current GitHub preflight replay of previously archived tests",
+    "sha256": "f46ba334348bcee16fa604bbcce0bf67188299467ad015c2dc466838150de41b"
+  },
+  "research/mz137-reproducibility/verification/figure_fidelity.json": {
+    "bytes": 1106,
+    "exact_archive_bytes": false,
+    "origin": "Current plotting replay comparison",
+    "sha256": "117c034663191e28c1db06f1780b7dbdf7f435a3fff1ffa3f79f544463040eba"
+  },
+  "research/mz137-reproducibility/verification/independent.json": {
+    "bytes": 580,
+    "exact_archive_bytes": false,
+    "origin": "Current GitHub preflight replay of previously archived tests",
+    "sha256": "fea436f75b9cad3e3f5667be140b656705f493b557a61d92628cacfb17eb8f51"
+  },
+  "research/mz137-reproducibility/verification/math.json": {
+    "bytes": 534,
+    "exact_archive_bytes": false,
+    "origin": "Current GitHub preflight replay of previously archived tests",
+    "sha256": "72f1a8797c8b3684b4764bc8d6e50e5034e80baf61b26f19610a4a8b3f3f0d60"
+  },
+  "research/mz137-reproducibility/verification/witness.json": {
+    "bytes": 454,
+    "exact_archive_bytes": false,
+    "origin": "Current GitHub preflight replay of previously archived tests",
+    "sha256": "9f0f113279991b71674535069f2a457782df0abc476ff161752cce31214db7c4"
+  }
+}

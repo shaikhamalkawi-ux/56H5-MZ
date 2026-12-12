@@ -1,0 +1,22 @@
+{
+  "nominal": 4768,
+  "prop1": 4768,
+  "prop2": 4768,
+  "prop3": 10187,
+  "family": 10187,
+  "singleton": 557,
+  "uniform": 10187,
+  "boundary": 946,
+  "degenerate": {
+    "gamma_zero": 2311,
+    "gamma_one": 828,
+    "gamma_inf": 1511,
+    "empty_true": 24,
+    "zero_forbidden": 2311
+  },
+  "failures": [],
+  "published_counterexample": "PASS",
+  "UPC_boundary_exact": "1098483489239/238395941426261",
+  "UPC_boundary_pct": 0.46078112012606365,
+  "scope": "Synthetic finite ledgers; not measured raw replay or proof of novelty."
+}

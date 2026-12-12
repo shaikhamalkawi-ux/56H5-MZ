@@ -1,0 +1,22 @@
+{
+  "synthetic_ledgers": 3600,
+  "perturbation_endpoint_tests": 10800,
+  "critical_equalities": 683,
+  "compact_witness_pairs": 1600,
+  "UPC_gamma": "118648728968511/119747212457750",
+  "UPC_boundary": "1098483489239/238395941426261",
+  "UPC_boundary_percent": 0.46078112012606365,
+  "UPC_maximizers": [
+    [
+      9,
+      0
+    ],
+    [
+      30,
+      0
+    ]
+  ],
+  "same_optimum_different_individual_feasibility": "PASS",
+  "point_count_vs_target_count": "PASS",
+  "scope": "Archived UPC distances and exhaustive constructed binary 2D ledgers; no raw measurement replay."
+}

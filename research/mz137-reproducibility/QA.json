@@ -1,0 +1,21 @@
+{
+  "status": "PASS_PARTIAL_SOURCE_REPLAY",
+  "registry_records": 400,
+  "reference_manifest_records": 100,
+  "expanded_manifest_records": 300,
+  "actual_member_hash_checks": 80,
+  "exact_distance_vectors_matching_existing_ledger": 780,
+  "rounded_feature_vectors": 237,
+  "rounded_coordinates": 1185,
+  "exact_frozen_scores": 78,
+  "calibration_score_digest_verified": true,
+  "reference_scale_parity": true,
+  "threshold_parity": true,
+  "admission_hold_preserved": true,
+  "malformed_source_rejection": true,
+  "missing_member_rejection": true,
+  "duplicate_member_rejection": true,
+  "unexecuted_source_members": 320,
+  "python": "3.13.5",
+  "scope": "New portable workflow verification; not new measurements or an independent validation cohort. No claim of a fresh publisher download."
+}

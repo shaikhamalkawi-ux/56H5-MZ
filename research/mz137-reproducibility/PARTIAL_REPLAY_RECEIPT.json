@@ -1,0 +1,67 @@
+{
+  "status": "PASS_EXPLICIT_PARTIAL_SCOPE",
+  "source_files_verified": 80,
+  "registry_files": 400,
+  "selected_bearings": [
+    "K001",
+    "K002",
+    "K004",
+    "KI16"
+  ],
+  "admitted_files": 79,
+  "verified_rounded_vectors": 237,
+  "verified_rounded_coordinates": 1185,
+  "recomputed_scales": [
+    803665450,
+    625611984,
+    796615603
+  ],
+  "recomputed_threshold": "50083547735/312805992",
+  "verified_frozen_scores": 78,
+  "distance_vectors_reconstructed": 780,
+  "holds": [
+    {
+      "file": "N15_M07_F10_KI16_9.mat",
+      "native_span": 4.283332791552322,
+      "samples": 274134,
+      "reason": "Frozen native span gate; no features or decision"
+    }
+  ],
+  "by_bearing": [
+    {
+      "bearing": "K001",
+      "admitted": 20,
+      "holds": 0,
+      "decisions": 0,
+      "full_correct": 0,
+      "reduced_correct": 0
+    },
+    {
+      "bearing": "K002",
+      "admitted": 20,
+      "holds": 0,
+      "decisions": 0,
+      "full_correct": 0,
+      "reduced_correct": 0
+    },
+    {
+      "bearing": "K004",
+      "admitted": 20,
+      "holds": 0,
+      "decisions": 20,
+      "full_correct": 0,
+      "reduced_correct": 0
+    },
+    {
+      "bearing": "KI16",
+      "admitted": 19,
+      "holds": 1,
+      "decisions": 19,
+      "full_correct": 19,
+      "reduced_correct": 19
+    }
+  ],
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "scope": "Raw-member replay and frozen decision parity only; no prospective trial, no full retention or LOBO optimization replay in this script. No claim about unselected files or a physical calibration."
+}

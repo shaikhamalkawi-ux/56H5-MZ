@@ -1,0 +1,36 @@
+{
+  "status": "PASS_COMPACT_ADAPTER_REPLAY",
+  "historical_distance_vectors": 7180,
+  "cases_retuning": 4,
+  "bearing_blocked_folds": 30,
+  "optimal_envelope_folds": 30,
+  "axis_swapped_set_checks": 30,
+  "canonical_result_commitments": 4,
+  "fresh_replay_files_equal": {
+    "OPTIMUM_ENVELOPE.json": true,
+    "BLOCKED_FITS.json": true,
+    "RETUNING_AUDIT.json": true,
+    "CONSENSUS.json": true,
+    "CERTIFICATE_RECEIPT.json": true
+  },
+  "input_rejection_checks": {
+    "missing": {
+      "rejected": true,
+      "error": "ValueError: Complete 359-by-20 ledger required"
+    },
+    "duplicate": {
+      "rejected": true,
+      "error": "ValueError: Invalid, duplicate or out-of-scope ledger entry"
+    },
+    "changed": {
+      "rejected": true,
+      "error": "ValueError: Historical ledger commitment mismatch"
+    }
+  },
+  "earlier_raw_adapter_replay": "80/400; unchanged code and registry; not rerun in this round",
+  "full_raw_adapter_run": "NOT EXECUTED",
+  "no_new_scientific_results": true,
+  "rights": "PRIVATE until author/rights approval",
+  "initial_adapter_bug": "An output-path variable was shadowed in the original fold-loop integration; fixed before the successful runs. All historical numerical digests already matched before that I/O failure.",
+  "python": "3.13.5"
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "assertions": 61,
+  "constructed_lattice_cases": 60,
+  "scope": "Synthetic subset of archived R2 tests; no measurements or human study."
+}
