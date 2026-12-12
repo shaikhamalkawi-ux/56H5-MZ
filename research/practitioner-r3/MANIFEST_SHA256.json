@@ -1,0 +1,38 @@
+{
+  "H5_R3_Blank_Template.xlsx": {
+    "bytes": 29257,
+    "sha256": "8015eb1c5d23d0fa8bafee9c9b3c98dba60d7cfc283070f05853377083ffe7b6"
+  },
+  "H5_R3_Example.xlsx": {
+    "bytes": 29896,
+    "sha256": "7bf4cc6e76f8400d430cd7530791b1be469453f8bd34295ff83229f3614a53b0"
+  },
+  "README.md": {
+    "bytes": 1978,
+    "sha256": "92a41ada0b3e8100a9ef09bfb7a3de1d8e2b536f25112df61de4c6afbdc998a4"
+  },
+  "build_public.py": {
+    "bytes": 1427,
+    "sha256": "8fbeb4b03cf075d6d61626c05614b7d3cc23495504e58a29d81c663e52f457bb"
+  },
+  "constructed.json": {
+    "bytes": 3789,
+    "sha256": "dba4efb5aede383a0d5636536a4442cc6a80511e5f49cab00ac140476614069a"
+  },
+  "extensions.js": {
+    "bytes": 6015,
+    "sha256": "de7201e140895ffb864e40970372e4e410cdc38ec9026ea6aa003844282a77ce"
+  },
+  "index.html": {
+    "bytes": 140637,
+    "sha256": "f0dc7a7a3ed4837e73d90448abeb83dab7b024517d677ba2b11702bba622baf6"
+  },
+  "ui.html": {
+    "bytes": 13644,
+    "sha256": "99cf9f67c3b54d116fdec209e8012c0e9d1b2bc05ea681b5cdd5b0eb7c3530ac"
+  },
+  "ui.js": {
+    "bytes": 14955,
+    "sha256": "9da0add5df27c65fe05552fb25153a4dd10611321a78bedabcd5d1216f2b3d27"
+  }
+}

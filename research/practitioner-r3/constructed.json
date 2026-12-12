@@ -1,0 +1,257 @@
+{
+  "title": "Constructed teaching example",
+  "channels": [
+    "channel_1",
+    "channel_2",
+    "channel_3"
+  ],
+  "scales": [
+    "1",
+    "1",
+    "1"
+  ],
+  "threshold": "1",
+  "expected": 7,
+  "source": "Constructed teaching coordinates; not measured signals or validation evidence.",
+  "rows": [
+    {
+      "id": "REF01",
+      "unit": "REF",
+      "role": "reference",
+      "reason": "",
+      "features": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "REF02",
+      "unit": "REF",
+      "role": "reference",
+      "reason": "",
+      "features": [
+        [
+          "100",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "100",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "100",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "H01",
+      "unit": "Healthy-A",
+      "role": "healthy",
+      "reason": "",
+      "features": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "H02",
+      "unit": "Healthy-B",
+      "role": "healthy",
+      "reason": "",
+      "features": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "H03",
+      "unit": "Healthy-C",
+      "role": "healthy",
+      "reason": "",
+      "features": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "D01",
+      "unit": "Damage-A",
+      "role": "damage",
+      "reason": "",
+      "features": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "D02",
+      "unit": "Damage-B",
+      "role": "damage",
+      "reason": "",
+      "features": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "D03",
+      "unit": "Damage-C",
+      "role": "damage",
+      "reason": "",
+      "features": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "X01",
+      "unit": "Excluded",
+      "role": "hold",
+      "reason": "Example: incomplete source record",
+      "features": null
+    }
+  ]
+}
