@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "seed": 56152026,
+  "cases": 300,
+  "multiple_healthy_frontier_cases": 143,
+  "tied_optimum_cases": 0,
+  "positive_margin_cases": 204,
+  "exact_comparison": "Exhaustive coherent exemplar products + both sweeps; direct half-margin and boundary checks on positive-margin cases."
+}

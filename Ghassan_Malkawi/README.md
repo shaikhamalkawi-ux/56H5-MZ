@@ -2,6 +2,7 @@
 
 Version-pinned public resource index for the finite-library threshold-repairability study. This index identifies the project resources; it is not a manuscript publication or a new license grant.
 
+- [Ghassan Malkawi / MZ138 — Maximum-Margin and Radial Repair Reproducibility](../research/mz138-margin-radial/)
 - [Ghassan Malkawi / MZ137 — Computational Algorithms and Reproducibility Evidence](https://github.com/shaikhamalkawi-ux/56H5-MZ/tree/246dc3bd10c33b753194c1fc776615916d6fc38b/research/mz137-reproducibility)
 - [Ghassan Malkawi / Extended Methods](https://github.com/shaikhamalkawi-ux/56H5-MZ/blob/29566b4fddaa6b5ea57cb22846b14d3674c20660/research/mz136-ep1/extended_methods/extended_methods.pdf)
 - [Ghassan Malkawi / Technical Companion](https://github.com/shaikhamalkawi-ux/56H5-MZ/blob/3e1db2b51b41d5af60c7d0ec084e563906144056/research/mz135-ep9/technical/technical_companion.pdf)
