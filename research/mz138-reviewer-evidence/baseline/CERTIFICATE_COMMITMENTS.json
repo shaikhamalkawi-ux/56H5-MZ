@@ -1,0 +1,8 @@
+{
+  "ledger_sha256_canonical_json": "11775284819313d28365ce6b650e1d6108ba2a18bd1182343c38222c4ec9e0d9",
+  "retuning_sha256_canonical_json": "8c131b88e9d75aad43ae30389bd45538ae451e19c0d4adfeb3bed0a8863c9e2b",
+  "blocked_sha256_canonical_json": "3a02baa8ccf102e44e129cedb33e5e7e754c6fb3e0ce2890625bbe596e4993a8",
+  "envelope_sha256_canonical_json": "c4fb9b53e0d54514406d9444712508b13b5c242e787eeae212936a4793eb17cb",
+  "consensus_sha256_canonical_json": "1da6a57e0702565f1554cd2164a8ff3871ab67c5752df7c9f2311b9d71bd0dd7",
+  "scope": "399 admitted original MAT recordings (20 reference, 20 calibration, 359 held); one unchanged source HOLD. Digests are commitments to historical outputs, not independent measurements."
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "Historical compact ledger and exploratory reanalysis, not full raw acquisition",
+  "csv_sha256": {
+    "folds.csv": "9ea08d93999bcec15d4436baef55e5542e1eccbd92c1431690193372d33b566d",
+    "decisions.csv": "5434fade9503987a771e7306aaf391df9f0c8b97b6a1e24c3c2b0a077f46bbb0",
+    "radial_folds.csv": "0855871433aaf3c74a9cc9a89ed65a3abc96b1c5120d5d0849bac788278fb2cc",
+    "radial_records.csv": "fb9a21c0c55d929bf843168a64ffb22d85c598e09b5f423f18883d8b218e81b6"
+  },
+  "summary_sha256_canonical_json": {
+    "summary.json": "43b0a7d543ad097e8e8c8e5ac2f701164cdfb71686c12ac8d84b37b15fd04432",
+    "radial_summary.json": "2324f198d7de3be292d47ce78fdedae1132b4f83ae5c80a459b31391f2c0e317"
+  }
+}

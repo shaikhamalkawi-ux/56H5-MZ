@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "input_scope": "complete historical compact ledger reconstructed from archived features and distances; no new raw analysis",
+  "historical_distance_vectors": 7180,
+  "held_records": 359,
+  "additional_admitted_records": 299,
+  "folds": 30,
+  "record_scope_checks": 598,
+  "csv_byte_parity": 4,
+  "canonical_summary_parity": 2,
+  "clean_rerun_outputs_byte_identical": 6,
+  "negative_commitment_mutations_rejected": 2,
+  "synthetic_cases": 300,
+  "prior_portable_raw_members_verified": 80,
+  "prior_portable_raw_members_expected": 400,
+  "full_portable_raw_chain_executed": false,
+  "rights": "no raw, row-level measured arrays or private manuscript published"
+}

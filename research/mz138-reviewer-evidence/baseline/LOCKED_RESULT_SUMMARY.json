@@ -1,0 +1,297 @@
+{
+  "scope": "Historical finite-ledger outputs; retrospective existence ceilings and exploratory bearing-blocked fits, not new or prospective validation.",
+  "retuning": [
+    {
+      "damage": 239,
+      "free_full_feasible": true,
+      "free_retention_ceiling": 60,
+      "frozen_damage": 239,
+      "frozen_healthy": 20,
+      "healthy": 60,
+      "menu": [
+        "phase_current_1",
+        "phase_current_2",
+        "vibration_1"
+      ],
+      "panel": "remaining admitted 299",
+      "scalar_full_feasible": false,
+      "scalar_retention_ceiling": 40
+    },
+    {
+      "damage": 239,
+      "free_full_feasible": true,
+      "free_retention_ceiling": 60,
+      "frozen_damage": 239,
+      "frozen_healthy": 20,
+      "healthy": 60,
+      "menu": [
+        "phase_current_2",
+        "vibration_1"
+      ],
+      "panel": "remaining admitted 299",
+      "scalar_full_feasible": false,
+      "scalar_retention_ceiling": 40
+    },
+    {
+      "damage": 279,
+      "free_full_feasible": true,
+      "free_retention_ceiling": 80,
+      "frozen_damage": 279,
+      "frozen_healthy": 40,
+      "healthy": 80,
+      "menu": [
+        "phase_current_1",
+        "phase_current_2",
+        "vibration_1"
+      ],
+      "panel": "combined admitted 359",
+      "scalar_full_feasible": false,
+      "scalar_retention_ceiling": 40
+    },
+    {
+      "damage": 279,
+      "free_full_feasible": true,
+      "free_retention_ceiling": 80,
+      "frozen_damage": 279,
+      "frozen_healthy": 40,
+      "healthy": 80,
+      "menu": [
+        "phase_current_2",
+        "vibration_1"
+      ],
+      "panel": "combined admitted 359",
+      "scalar_full_feasible": false,
+      "scalar_retention_ceiling": 40
+    }
+  ],
+  "optimal_set_ranges": {
+    "new_only": {
+      "healthy_retention_range": [
+        20,
+        60
+      ],
+      "damage_rejection_range": [
+        207,
+        239
+      ],
+      "all_admitted_correct_bearings_range": [
+        11,
+        15
+      ],
+      "complete_correct_bearings_range": [
+        10,
+        14
+      ],
+      "perfect_possible_folds": 15,
+      "perfect_necessary_folds": 11
+    },
+    "prior_panel_plus_new": {
+      "healthy_retention_range": [
+        20,
+        60
+      ],
+      "damage_rejection_range": [
+        227,
+        239
+      ],
+      "all_admitted_correct_bearings_range": [
+        12,
+        15
+      ],
+      "complete_correct_bearings_range": [
+        11,
+        14
+      ],
+      "perfect_possible_folds": 15,
+      "perfect_necessary_folds": 12
+    }
+  },
+  "held_bearing_outcomes": [
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "K004",
+      "expected": "20",
+      "full_correct": "0",
+      "healthy": "True",
+      "reduced_correct": "0",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "K005",
+      "expected": "20",
+      "full_correct": "0",
+      "healthy": "True",
+      "reduced_correct": "0",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "K006",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "True",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KA15",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KA16",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KA22",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KA30",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KB23",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KB24",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KB27",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KI14",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "19",
+      "agreement": "19",
+      "bearing": "KI16",
+      "expected": "20",
+      "full_correct": "19",
+      "healthy": "False",
+      "reduced_correct": "19",
+      "status": "HOLD"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KI17",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KI18",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    },
+    {
+      "admitted": "20",
+      "agreement": "20",
+      "bearing": "KI21",
+      "expected": "20",
+      "full_correct": "20",
+      "healthy": "False",
+      "reduced_correct": "20",
+      "status": "PASS"
+    }
+  ],
+  "consensus": {
+    "new_only": {
+      "correct_issued": 227,
+      "incorrect_issued": 0,
+      "disagreement_hold": 72,
+      "source_hold": 1
+    },
+    "prior_panel_plus_new": {
+      "correct_issued": 247,
+      "incorrect_issued": 0,
+      "disagreement_hold": 52,
+      "source_hold": 1
+    }
+  },
+  "selection": {
+    "new_only_free": [
+      20,
+      239
+    ],
+    "prior_plus_new_free": [
+      20,
+      239
+    ],
+    "new_only_scalar": [
+      20,
+      221
+    ],
+    "prior_plus_new_scalar": [
+      20,
+      239
+    ],
+    "healthy_denominator": 60,
+    "admitted_damage_denominator": 239,
+    "source_hold": "KI16_9"
+  },
+  "source": "Project analyses on Paderborn Bearing DataCenter, non-commercial academic reproduction; see RIGHTS_AND_ATTRIBUTION.md."
+}
