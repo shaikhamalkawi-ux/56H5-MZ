@@ -1,0 +1,122 @@
+{
+  "UPC_endpoint_matches": 126,
+  "UPC_nominal": 42,
+  "UPC_strict_improvement_UNSAT": 126,
+  "Ljubljana_24D_contracts": 24,
+  "Ljubljana_all_matches": 48,
+  "Ottawa_feasibility": 315,
+  "Ottawa_strict_margin_upper": 82,
+  "Paderborn_retrospective_optima": 6,
+  "Paderborn_record_selector_checks": 2392,
+  "Paderborn_frozen_menu_parity": 359,
+  "Paderborn_development_folds": 30,
+  "synthetic_exhaustive": 248,
+  "upc_geometry": {
+    "elapsed_s": {
+      "min": 0.009885612000061883,
+      "median": 0.15985283200001277,
+      "max": 1.3958935310000697
+    },
+    "peak_RSS_MiB": {
+      "min": 31.40234375,
+      "median": 31.81640625,
+      "max": 36.43359375
+    },
+    "peak_pruned_frontier": {
+      "min": 7,
+      "median": 51.0,
+      "max": 111
+    },
+    "peak_unpruned_candidates": {
+      "min": 9,
+      "median": 52.0,
+      "max": 115
+    },
+    "sweep_points": {
+      "min": 40,
+      "median": 676.0,
+      "max": 3136
+    }
+  },
+  "upc_maxsat": {
+    "optimize_s": {
+      "min": 0.008608719000108067,
+      "median": 0.17336537199997792,
+      "max": 3.5990395449999824
+    },
+    "upper_s": {
+      "min": 0.00821727299990016,
+      "median": 0.12445872650005185,
+      "max": 3.4219524259999616
+    },
+    "encoding_s": {
+      "min": 0.0006822779999993145,
+      "median": 0.024713694500064776,
+      "max": 1.0738337409999303
+    },
+    "peak_RSS_MiB": {
+      "min": 38.96875,
+      "median": 40.1640625,
+      "max": 73.390625
+    },
+    "variables": {
+      "min": 192,
+      "median": 1040.0,
+      "max": 7880
+    },
+    "hard_clauses": {
+      "min": 196,
+      "median": 1583.0,
+      "max": 15395
+    }
+  },
+  "lj_maxsat": {
+    "optimize_s": {
+      "min": 0.030841852999969888,
+      "median": 0.09578853799996523,
+      "max": 0.7991003239999372
+    },
+    "upper_s": {
+      "min": 0.010927147999950648,
+      "median": 0.04392036550007106,
+      "max": 1.0338751379999849
+    },
+    "peak_RSS_MiB": {
+      "min": 49.83984375,
+      "median": 51.8828125,
+      "max": 56.48828125
+    },
+    "variables": {
+      "min": 500,
+      "median": 1750.0,
+      "max": 3920
+    },
+    "hard_clauses": {
+      "min": 490,
+      "median": 1749.5,
+      "max": 3995
+    }
+  },
+  "lj_bitset": {
+    "elapsed_s": {
+      "min": 0.005077616999983547,
+      "median": 0.0667962490000491,
+      "max": 0.6253622389999691
+    },
+    "peak_RSS_MiB": {
+      "min": 27.87890625,
+      "median": 28.00390625,
+      "max": 28.00390625
+    },
+    "nodes": {
+      "min": 1,
+      "median": 3.5,
+      "max": 63
+    },
+    "peak_pending_states": {
+      "min": 1,
+      "median": 13.0,
+      "max": 92
+    }
+  }
+}
