@@ -1,0 +1,10 @@
+variant,representation,paired,both_feasible,restricted_only,expanded_only,neither
+ACC15k,refined_12D,15,0,15,0,0
+ORIGINAL_RAW,bands_2D,15,0,7,0,8
+ORIGINAL_RAW,bands_8D,15,0,15,0,0
+ORIGINAL_RAW,refined_12D,15,0,15,0,0
+ORIGINAL_RAW,summed_2D,15,0,0,0,15
+ZERO_MEAN_FIXED,bands_2D,15,0,0,0,15
+ZERO_MEAN_FIXED,bands_8D,15,0,8,0,7
+ZERO_MEAN_FIXED,refined_12D,15,0,15,0,0
+ZERO_MEAN_FIXED,summed_2D,15,0,1,0,14
