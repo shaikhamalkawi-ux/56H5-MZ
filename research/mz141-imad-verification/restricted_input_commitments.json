@@ -38,5 +38,9 @@
   "inputs/mz138/r5/results/h5_lobo_results.json": {
     "bytes": 15537,
     "sha256": "ab2aa04d3c31e2e37e1c10fa0aa80a12ab57e365938b70a50a4194d1ddc3b935"
+  },
+  "inputs/mz132/results/geometry_ledgers.json": {
+    "bytes": 339335,
+    "sha256": "4f3b8442883e009e32daa5adaf6ce644be8a054db71102cdf44d865e9455c882"
   }
 }
