@@ -12,7 +12,7 @@ python code/ottawa_witness_check.py
 These three commands require no restricted input. In the second, the three Ottawa feature ledgers and archived fold reference outcomes are included (derived data, CC BY 4.0, see attribution). Results are computed from the features using training-only scale and exact integer distances; every held bearing is excluded before forming development references. We independently check feasibility in all 315 folds and strict improvement beyond the 82 previously attained exact positive margins, and directly verify all 82 attained exact witnesses and held-selector outcomes. The matched cohort uses the same 15 held specimens, 14 vs 19 development bearings. Changes in fault class, specimen composition, and reference scaling are confounded with load: no causal effect is claimed.
 
 ## Controlled evidence
-- UPC: 42 nominal ledgers × 3 perturbation scenarios, 126 blind Partial MaxSAT optima plus fresh strict-improvement UNSAT queries; full-library 78/80 and 77/80 with 7,800 forbidden vectors at each node. One soft target Boolean, all rivals hard. No timeout accepted as a proof.
+- UPC: 42 nominal ledgers × 3 perturbation scenarios, 126 blind Partial MaxSAT optima plus fresh strict-improvement UNSAT queries; full-library 78/80 and 77/80 with 7,800 forbidden vectors at each node. One soft target Boolean, all rivals hard. No timeout accepted as a proof. Re-executed original family/identity and forced-retention algorithms also reproduce all five result CSVs (2,912 record-case rows, 165 optimal-family rows, 160 forced-retention results, 40 impossible-option witnesses).
 - 248 independently enumerated small synthetic cases (including exact ties, duplicate reference options, zero-rival infeasibility, empty desired bags and dropped-target rivals), plus permutation check.
 - Ljubljana: 24 real 24-dimensional contracts, independent MaxSAT and instrumented bitset branch-and-bound; all 48 method/case results agree with the archived ceiling. Timing and peak pending states reported separately from 3D Pareto frontier.
 - Jacket: seven independently solved local, pooled and common radius contracts using actual 24-channel context-specific feature ledgers; exact nested ceilings 24, 23 and 20.
@@ -23,6 +23,9 @@ The original UPC, Ljubljana and Paderborn source-derived exact record-level inpu
 ```bash
 python code/run_upc.py
 python code/benchmark_geometry.py
+# with the same authorized inputs, replay archived identity and forced inclusion:
+python inputs/mz106/MZ106_CommitteeAudit/identity_audit.py inputs/mz106/MZ106_CommitteeAudit/inputs inputs/mz106/MZ106_CommitteeAudit/inputs/retention_stability.csv results/identity_replay
+python inputs/mz106/MZ106_CommitteeAudit/repair_price.py inputs/mz106/MZ106_CommitteeAudit/inputs inputs/mz106/MZ106_CommitteeAudit/inputs/retention_stability.csv results/identity_replay
 python code/run_highdim.py
 python code/jacket_maxsat.py
 python code/paderborn_specimens.py
