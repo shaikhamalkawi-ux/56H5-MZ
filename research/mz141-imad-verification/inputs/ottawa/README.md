@@ -1,0 +1,20 @@
+# MZ140-J1 — Ottawa V5 audit and reproducibility
+Independent audit of the archived MZ139 feature/solver ledger, prepared 20 December 2026 for the Measurement: Sensors journal candidate.
+
+## Source and attribution
+M. Sehri and P. Dumond, University of Ottawa Rolling-element Dataset — Vibration and Acoustic Faults under Constant Load and Speed conditions (UORED-VAFCLS), Mendeley Data V5 (2023), https://doi.org/10.17632/y2px5tg92h.5, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Data descriptor: M. Sehri, P. Dumond and M. Bouchard, Data in Brief 49 (2023), 109327, https://doi.org/10.1016/j.dib.2023.109327.
+The supplied input and derived feature ledgers are adapted from the source; changes include zero-mean spectral processing, reference-only scaling, quantization, distances, and foldwise certificates. Original raw recordings are not redistributed. Download the original 60 CSVs from the source's V5 CSV directory, preserving names; results/MZ140_source_member_manifest.csv lists exact paths, bytes and source SHA-256. Place the 60 CSVs alone in a single local directory. The archived original feature ledger is supplied as-is; effects of changing it to centered extraction cannot be attributed solely to DC removal.
+
+## Replay
+Test environment: Python 3.12.16, NumPy 2.3.5, pandas 2.2.3. Install the above requirements. Run from the extracted archive root, using a **new empty** replay directory so that cached extraction is not reused. Replace /path/to/raw_csvs with the real directory.
+```sh
+python independent_ottawa.py --raw /path/to/raw_csvs --archived inputs/original.csv --old-folds inputs/folds.csv --old-zero-mean inputs/zero_mean.csv --out replay
+python optimal_frontier.py --centered replay/MZ140_centered_features.csv --archived inputs/original.csv --folds replay/MZ140_exact_folds.csv --out replay
+python bandwidth_sensitivity.py --raw /path/to/raw_csvs --centered replay/MZ140_centered_features.csv --folds replay/MZ140_exact_folds.csv --out replay
+```
+The first command validates all 60 raw SHA-256 checks and extracts centered features, then searches the finite exact integer ledger. The second enumerates all weak-optimal **minimal** corners and runs 300 seeded exhaustive synthetic checks. The last repeats the 12D calculation after replacing the accelerometer's 10–20 kHz bin range by 10–15 kHz, while retaining the acoustic band. Floating point extraction/log calculation is not exact continuous physical measurement; the subsequent rounded-log integer-ledger search and rational margin comparisons are exact. Small floating point differences across platforms can alter tie selection, so compare scientific outcomes and exact ledger witnesses, not byte identity of regenerated floating-point CSVs.
+
+## Expected results
+60/60 original source SHA-256 checks; 280/280 archived feasibility statuses reproduced; all 66 feasible fold margins agree to two decimal percentage precision. 282 maximum-margin minimal corners (42 tied folds) across the primary analysis; 35 additional bandwidth folds with 16 positive exact optima. No node cap, timeout, or indeterminate feasibility. Centered 12D: 15/15 nominal-400-N folds, 1/20 mixed-load folds, median same-load margin 66.12%; development-only lexicographic margin corner retains 10/15 held healthy records and rejects 28/30 held damage recordings. Even retrospective choice among all maximum-margin minimal corners gives all three correct in only 9/15 folds (all such corners succeed in 8/15). With the accelerometer specification sensitivity, same feasibility counts remain; any/all such corner succeeds in 10/15 and 9/15, respectively.
+No claim of population performance, safety, prospective representation selection, or physical sensor uncertainty. Unresolved mixed-load folds produce no diagnostic decision. Source load, fault and specimen composition are confounded. This is the historical MZ140 protocol; the MZ141 public release supplies derived features and fold outcomes, not its complete raw-replay archive. Existing MZ138 GitHub citations remain unchanged.
