@@ -1,0 +1,6 @@
+# Final numerical audit — MZ142 (24 December 2026)
+
+Companion to the preserved MZ141 independent verification release, commit c62b85bc623eff8971a56001facc3aff081fa736. No measured result changed. The Ottawa weak ratio boundary now excludes the zero-over-zero coordinate (defined ratio zero). The corrected Ottawa supplementary archive contains code, historical processed data under CC BY 4.0 with attribution, and exact replay receipts. It includes 382 additional small tests, 44,760 exact rank comparisons, 72 finite-positive frontier comparisons, and replay of all 82 stored measured finite-optimum frontiers (313 corners). All 315 measured ledgers have strictly positive forbidden coordinates. No new raw-signal extraction or physical observations are claimed.
+
+- [Ottawa_Audit_Code_and_Results.zip](Ottawa_Audit_Code_and_Results.zip), SHA-256 `e521b453407ce7b4368fac4547e49084fc0e111af556b351be6d12356e015328`; see internal README for source attribution and execution.
+- [Additional input commitments](additional_input_commitments.json) identify three existing controlled inputs without redistributing them. The original MZ141 release and all earlier pins remain unchanged. No restricted non-Ottawa recording-level data or manuscript PDFs are included.
