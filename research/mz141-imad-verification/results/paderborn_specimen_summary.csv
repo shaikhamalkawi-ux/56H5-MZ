@@ -1,0 +1,17 @@
+scope,selector,healthy,bearings,records_admitted,records_correct,all_admitted_correct,complete_correct,holds
+new_only,frozen,True,3,60,20,1,1,0
+new_only,frozen,False,12,239,239,12,11,1
+new_only,scalar,True,3,60,20,1,1,0
+new_only,scalar,False,12,239,221,11,10,1
+new_only,lex,True,3,60,20,1,1,0
+new_only,lex,False,12,239,239,12,11,1
+new_only,margin,True,3,60,20,1,1,0
+new_only,margin,False,12,239,228,11,10,1
+prior_panel_plus_new,frozen,True,3,60,20,1,1,0
+prior_panel_plus_new,frozen,False,12,239,239,12,11,1
+prior_panel_plus_new,scalar,True,3,60,20,1,1,0
+prior_panel_plus_new,scalar,False,12,239,239,12,11,1
+prior_panel_plus_new,lex,True,3,60,20,1,1,0
+prior_panel_plus_new,lex,False,12,239,239,12,11,1
+prior_panel_plus_new,margin,True,3,60,20,1,1,0
+prior_panel_plus_new,margin,False,12,239,238,11,10,1
