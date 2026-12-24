@@ -1,0 +1,28 @@
+{
+  "archived_and_recomputed_csvs": {
+    "upc_forced_inclusion.csv": {
+      "rows": 160,
+      "match": true
+    },
+    "upc_identity_summary.csv": {
+      "rows": 42,
+      "match": true
+    },
+    "upc_impossible_exemplar_witnesses.csv": {
+      "rows": 40,
+      "match": true
+    },
+    "upc_optimal_families.csv": {
+      "rows": 165,
+      "match": true
+    },
+    "upc_record_identity.csv": {
+      "rows": 2912,
+      "match": true
+    }
+  },
+  "all_42_optimal_families_invariant": true,
+  "forced_retention_records": 160,
+  "impossible_options_verified": 40,
+  "synthetic_grid_comparisons": 900
+}
