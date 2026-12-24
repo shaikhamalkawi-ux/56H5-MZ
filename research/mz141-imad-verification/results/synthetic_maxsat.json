@@ -1,0 +1,1986 @@
+[
+  {
+    "case": "duplicated_true_options",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "strict_rival_tie",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "zero_rival_hard_infeasible",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "dropped_target_rival_remains",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "exclusion_only_rival_remains",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "all_targets_empty",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "no_rivals",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "permutation_original",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_000",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_001",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_002",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_003",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_004",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_005",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_006",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_007",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_008",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_009",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_010",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_011",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_012",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_013",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_014",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_015",
+    "d": 4,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_016",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_017",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_018",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_019",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_020",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_021",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_022",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_023",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_024",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_025",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_026",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_027",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_028",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_029",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_030",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_031",
+    "d": 4,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_032",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_033",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_034",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_035",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_036",
+    "d": 3,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_037",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_038",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_039",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_040",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_041",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_042",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_043",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_044",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_045",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_046",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_047",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_048",
+    "d": 3,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_049",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_050",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_051",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_052",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_053",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_054",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_055",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_056",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_057",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_058",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_059",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_060",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_061",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_062",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_063",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_064",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_065",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_066",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_067",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_068",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_069",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_070",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_071",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_072",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_073",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_074",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_075",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_076",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_077",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_078",
+    "d": 4,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_079",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_080",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_081",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_082",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_083",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_084",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_085",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_086",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_087",
+    "d": 3,
+    "brute": 5,
+    "partial_maxsat": 5,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_088",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_089",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_090",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_091",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_092",
+    "d": 3,
+    "brute": 5,
+    "partial_maxsat": 5,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_093",
+    "d": 3,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_094",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_095",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_096",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_097",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_098",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_099",
+    "d": 4,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_100",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_101",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_102",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_103",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_104",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_105",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_106",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_107",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_108",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_109",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_110",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_111",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_112",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_113",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_114",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_115",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_116",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_117",
+    "d": 3,
+    "brute": 5,
+    "partial_maxsat": 5,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_118",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_119",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_120",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_121",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_122",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_123",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_124",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_125",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_126",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_127",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_128",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_129",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_130",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_131",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_132",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_133",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_134",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_135",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_136",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_137",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_138",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_139",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_140",
+    "d": 3,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_141",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_142",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_143",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_144",
+    "d": 3,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_145",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_146",
+    "d": 4,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_147",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_148",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_149",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_150",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_151",
+    "d": 4,
+    "brute": 6,
+    "partial_maxsat": 6,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_152",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_153",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_154",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_155",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_156",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_157",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_158",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_159",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_160",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_161",
+    "d": 4,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_162",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_163",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_164",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_165",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_166",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_167",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_168",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_169",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_170",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_171",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_172",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_173",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_174",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_175",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_176",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_177",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_178",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_179",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_180",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_181",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_182",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_183",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_184",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_185",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_186",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_187",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_188",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_189",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_190",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_191",
+    "d": 2,
+    "brute": 5,
+    "partial_maxsat": 5,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_192",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_193",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_194",
+    "d": 2,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_195",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_196",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_197",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_198",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_199",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_200",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_201",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_202",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_203",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_204",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_205",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_206",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_207",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_208",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_209",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_210",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_211",
+    "d": 4,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_212",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_213",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_214",
+    "d": 3,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_215",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_216",
+    "d": 2,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_217",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_218",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_219",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_220",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_221",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_222",
+    "d": 2,
+    "brute": null,
+    "partial_maxsat": null,
+    "status": "NO_SAFE_RADIUS",
+    "passed": true
+  },
+  {
+    "case": "random_223",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_224",
+    "d": 2,
+    "brute": 4,
+    "partial_maxsat": 4,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_225",
+    "d": 3,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_226",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_227",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_228",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_229",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_230",
+    "d": 2,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_231",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_232",
+    "d": 4,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_233",
+    "d": 3,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_234",
+    "d": 2,
+    "brute": 1,
+    "partial_maxsat": 1,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_235",
+    "d": 4,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_236",
+    "d": 3,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_237",
+    "d": 4,
+    "brute": 0,
+    "partial_maxsat": 0,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_238",
+    "d": 4,
+    "brute": 2,
+    "partial_maxsat": 2,
+    "status": "OPTIMAL",
+    "passed": true
+  },
+  {
+    "case": "random_239",
+    "d": 3,
+    "brute": 3,
+    "partial_maxsat": 3,
+    "status": "OPTIMAL",
+    "passed": true
+  }
+]
