@@ -1,0 +1,42 @@
+{
+  "inputs/mz106/MZ106_CommitteeAudit/inputs/upc1/distance_ledger.csv": {
+    "bytes": 2459813,
+    "sha256": "6110f2346dbc4f6c0d0cbd99db3f980742732a1949300dbfb64d15ec9214322b"
+  },
+  "inputs/mz106/MZ106_CommitteeAudit/inputs/upc2/distance_ledger.csv": {
+    "bytes": 2463722,
+    "sha256": "28a498a2fe798cbd64e0ce356eef16df779d6fc53782799301b7ebe7556cb7d1"
+  },
+  "inputs/mz106/MZ106_CommitteeAudit/inputs/lj/distance_ledger.csv": {
+    "bytes": 1748102,
+    "sha256": "9f8340bbaa8d97b0277f964b69cab5d64761ba70112907baad8e3bd04b2dbfcb"
+  },
+  "inputs/mz106/MZ106_CommitteeAudit/inputs/retention_stability.csv": {
+    "bytes": 4321,
+    "sha256": "21b1a4e5563ee8ce0603b07cbded8ef550113c8294cbb8216a1687013d226a83"
+  },
+  "inputs/mz138/r4/results/EXACT_DISTANCE_LEDGER.csv": {
+    "bytes": 568088,
+    "sha256": "fed33356cfa64bbcf06b24ce4e36b5a3650cc6032a5652c10d4270f88f413bdd"
+  },
+  "inputs/mz138/r4/inputs/FROZEN_DECISIONS.csv": {
+    "bytes": 8981,
+    "sha256": "cf86eb9a9770a8a782e4d698a689e34d1e4ceb4811d49b5b3d188f5d435cb4a1"
+  },
+  "inputs/mz138/r4/inputs/FEATURES.csv": {
+    "bytes": 228645,
+    "sha256": "977bb24fa6767ebad3fc5f11fa10a1bada7e84e5d52c653d046498e29adb308d"
+  },
+  "inputs/mz138/margin/results/folds.csv": {
+    "bytes": 7536,
+    "sha256": "9ea08d93999bcec15d4436baef55e5542e1eccbd92c1431690193372d33b566d"
+  },
+  "inputs/mz138/margin/results/decisions.csv": {
+    "bytes": 44327,
+    "sha256": "5434fade9503987a771e7306aaf391df9f0c8b97b6a1e24c3c2b0a077f46bbb0"
+  },
+  "inputs/mz138/r5/results/h5_lobo_results.json": {
+    "bytes": 15537,
+    "sha256": "ab2aa04d3c31e2e37e1c10fa0aa80a12ab57e365938b70a50a4194d1ddc3b935"
+  }
+}
