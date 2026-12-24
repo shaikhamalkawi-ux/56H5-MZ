@@ -1,0 +1,7 @@
+panel,menu,healthy,damage,count,scalar_ceiling,frozen_healthy,status,upper_status,rival_options,true_options
+initial,2,20,40,20,20,20,OPTIMAL,UNSAT,800,400
+initial,3,20,40,20,20,20,OPTIMAL,UNSAT,800,400
+additional,2,60,239,60,40,20,OPTIMAL,UNSAT,4780,1200
+additional,3,60,239,60,40,20,OPTIMAL,UNSAT,4780,1200
+combined,2,80,279,80,40,40,OPTIMAL,UNSAT,5580,1600
+combined,3,80,279,80,40,40,OPTIMAL,UNSAT,5580,1600
