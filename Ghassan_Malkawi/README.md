@@ -2,6 +2,7 @@
 
 Version-pinned public resource index for the finite-library threshold-repairability study. This index identifies the project resources; it is not a manuscript publication or a new license grant.
 
+- [Ghassan Malkawi / MZ142 — Final corrected Ottawa audit and supplementary commitments](https://github.com/shaikhamalkawi-ux/56H5-MZ/tree/2045532c71e3e61c4b322e9b6f704e76d020b744/research/mz142-final-audit)
 - [Ghassan Malkawi / MZ141 — Independent exact verification, matched Ottawa and specimen-level analysis](https://github.com/shaikhamalkawi-ux/56H5-MZ/tree/c62b85bc623eff8971a56001facc3aff081fa736/research/mz141-imad-verification)
 - [Ghassan Malkawi / MZ138 — Reviewer Evidence and Reproducibility Archive](https://github.com/shaikhamalkawi-ux/56H5-MZ/tree/a92707654d5832030d764aaf211eb1eb8dd43417/research/mz138-reviewer-evidence)
 - [Ghassan Malkawi / MZ138 — Maximum-Margin and Radial Repair Reproducibility](https://github.com/shaikhamalkawi-ux/56H5-MZ/tree/5f381c7706ec544e6f83f9158342cba5c3d27113/research/mz138-margin-radial)
